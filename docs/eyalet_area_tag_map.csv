@@ -1,0 +1,478 @@
+region,area,target_tag,fallback_tag,notes
+mashriq,*,SYR,IRQ,Section 3.5.3 / remaining-Area Region table. Single-TAG Region (section 3.5.3): the whole Region is released to SYR. Level-3 chain: IRQ -> LEB.
+egypt,*,EGY,MAM,Section 3.5.3 / remaining-Area Region table. Single-TAG Region (section 3.5.3). Level-3 chain: MAM.
+persia,*,PER,TAB,Section 3.5.3 / remaining-Area Region table. Single-TAG Region (section 3.5.3). Level-3 chain: TAB.
+khorasan,*,KHO,AFG,Section 3.5.3 / remaining-Area Region table. Single-TAG Region (section 3.5.3). Level-3 chain: AFG.
+crimea,*,CRI,GEN,Section 3.5.3 / remaining-Area Region table. Single-TAG Region (section 3.5.3). Level-3 chain: GEN.
+maghreb,*,TUN,ALG,Section 3.5.4 level-3 priority chain (highest-dev approximation). Area-level split (section 3.5.2-A). Primary chain: TUN -> ALG -> MOR.
+maghreb,algiers_area,ALG,,Area-level split (section 3.5.2-A).
+maghreb,central_morocco_area,MOR,,Area-level split (section 3.5.2-A).
+maghreb,djerba_area,TUN,,Area-level split (section 3.5.2-A).
+maghreb,fezzan_area,FZA,TUN,Fezzan: fallback TUN if FZA is not releasable (R14).
+maghreb,gharb_area,MOR,,Area-level split (section 3.5.2-A).
+maghreb,high_plains_area,ALG,,Area-level split (section 3.5.2-A).
+maghreb,kabylia_area,ALG,,Area-level split (section 3.5.2-A).
+maghreb,north_morocco_area,MOR,,Area-level split (section 3.5.2-A).
+maghreb,north_sahara_area,ALG,,Area-level split (section 3.5.2-A).
+maghreb,ouled_nail_area,ALG,,Area-level split (section 3.5.2-A).
+maghreb,southern_morocco_area,MOR,,Area-level split (section 3.5.2-A).
+maghreb,sus_area,MOR,,Area-level split (section 3.5.2-A).
+maghreb,tafilalt_area,MOR,,Area-level split (section 3.5.2-A).
+maghreb,tripolitania_area,TUN,,Area-level split (section 3.5.2-A).
+maghreb,tunisia_area,TUN,,Area-level split (section 3.5.2-A).
+arabia,*,HED,YEM,Section 3.5.4 level-3 priority chain (highest-dev approximation). Area-level split (section 3.5.2-B). Najd-group Areas default to HED. Primary chain: HED -> YEM -> OMA.
+arabia,al_arid_area,HED,NAJ,Najd group: if NAJ already exists as a ROOT Core Eyalet it takes priority; otherwise HED (section 3.5.2-B). Alias row for the province-level name used by the source table.
+arabia,al_jawf_area,HED,NAJ,Najd group: if NAJ already exists as a ROOT Core Eyalet it takes priority; otherwise HED (section 3.5.2-B). Alias row for the province-level name used by the source table.
+arabia,al_qasim_area,HED,NAJ,"Najd group: if NAJ already exists as a ROOT Core Eyalet it takes priority; otherwise HED (section 3.5.2-B). Najd-group Area: target HED. The source table lists province-level names (Najd/Shammar/Al-Arid/Dawasir/Liwa/Al Jawf/Najran), which are represented by these HED Area rows."
+arabia,al_qatif_area,OMA,,Alias row for the province-level name used by the source table (Al-Qatif -> OMA).
+arabia,al_yamamah_area,HED,NAJ,"Najd group: if NAJ already exists as a ROOT Core Eyalet it takes priority; otherwise HED (section 3.5.2-B). Najd-group Area: target HED. The source table lists province-level names (Najd/Shammar/Al-Arid/Dawasir/Liwa/Al Jawf/Najran), which are represented by these HED Area rows."
+arabia,an_nafud_area,HED,NAJ,"Najd group: if NAJ already exists as a ROOT Core Eyalet it takes priority; otherwise HED (section 3.5.2-B). Najd-group Area: target HED. The source table lists province-level names (Najd/Shammar/Al-Arid/Dawasir/Liwa/Al Jawf/Najran), which are represented by these HED Area rows."
+arabia,asir_area,YEM,,Area-level split (section 3.5.2-B). Najd-group Areas default to HED.
+arabia,bahrain_area,OMA,,Area-level split (section 3.5.2-B). Najd-group Areas default to HED.
+arabia,dawasir_area,HED,NAJ,Najd group: if NAJ already exists as a ROOT Core Eyalet it takes priority; otherwise HED (section 3.5.2-B). Alias row for the province-level name used by the source table.
+arabia,dhofar_area,OMA,,Area-level split (section 3.5.2-B). Najd-group Areas default to HED.
+arabia,hadramut_area,YEM,,Area-level split (section 3.5.2-B). Najd-group Areas default to HED.
+arabia,liwa_area,HED,NAJ,Najd group: if NAJ already exists as a ROOT Core Eyalet it takes priority; otherwise HED (section 3.5.2-B). Alias row for the province-level name used by the source table.
+arabia,lower_yemen_area,YEM,,Area-level split (section 3.5.2-B). Najd-group Areas default to HED.
+arabia,mahra_area,YEM,,Area-level split (section 3.5.2-B). Najd-group Areas default to HED.
+arabia,mecca_area,HED,,Area-level split (section 3.5.2-B). Najd-group Areas default to HED.
+arabia,medina_area,HED,,Area-level split (section 3.5.2-B). Najd-group Areas default to HED.
+arabia,muscat_area,OMA,,Area-level split (section 3.5.2-B). Najd-group Areas default to HED.
+arabia,najd_area,HED,NAJ,Najd group: if NAJ already exists as a ROOT Core Eyalet it takes priority; otherwise HED (section 3.5.2-B). Alias row for the province-level name used by the source table.
+arabia,najran_area,HED,NAJ,Najd group: if NAJ already exists as a ROOT Core Eyalet it takes priority; otherwise HED (section 3.5.2-B). Alias row for the province-level name used by the source table.
+arabia,oman_area,OMA,,Area-level split (section 3.5.2-B). Najd-group Areas default to HED.
+arabia,pirate_coast_area,OMA,,Area-level split (section 3.5.2-B). Najd-group Areas default to HED.
+arabia,shammar_area,HED,NAJ,Najd group: if NAJ already exists as a ROOT Core Eyalet it takes priority; otherwise HED (section 3.5.2-B). Alias row for the province-level name used by the source table.
+arabia,tabuk_area,HED,,Area-level split (section 3.5.2-B). Najd-group Areas default to HED.
+arabia,tihama_al_yemen_area,YEM,,Area-level split (section 3.5.2-B). Najd-group Areas default to HED.
+arabia,upper_yemen_area,YEM,,Area-level split (section 3.5.2-B). Najd-group Areas default to HED.
+caucasia,*,GEO,SRV,Section 3.5.4 level-3 priority chain (highest-dev approximation). Area-level split (section 3.5.2-C). ARM falls back to GEO when not releasable (R9). Primary chain: GEO -> SRV -> ARM.
+caucasia,armenia_area,ARM,GEO,ARM falls back to GEO when ARM is not releasable (R9).
+caucasia,circassia_area,ARM,GEO,Section 3.5.2-C groups Circassia under ARM; fallback GEO.
+caucasia,dagestan_area,SRV,,Area-level split (section 3.5.2-C). ARM falls back to GEO when not releasable (R9).
+caucasia,imereti_area,GEO,,Area-level split (section 3.5.2-C). ARM falls back to GEO when not releasable (R9).
+caucasia,kartli_kakheti_area,GEO,,Area-level split (section 3.5.2-C). ARM falls back to GEO when not releasable (R9).
+caucasia,samtskhe_area,GEO,,Area-level split (section 3.5.2-C). ARM falls back to GEO when not releasable (R9).
+caucasia,shirvan_area,SRV,,Area-level split (section 3.5.2-C). ARM falls back to GEO when not releasable (R9).
+pontic_steppe,*,GOL,AST,Section 3.5.3 / remaining-Area Region table. Area-level split (section 3.5.2-D). Level-3 chain: AST -> CRI.
+pontic_steppe,astrakhan_area,AST,,Area-level split (section 3.5.2-D).
+pontic_steppe,cherkassia_area,GOL,,Area-level split (section 3.5.2-D).
+pontic_steppe,don_area,GOL,,Area-level split (section 3.5.2-D).
+pontic_steppe,kuban_area,GOL,,Area-level split (section 3.5.2-D).
+pontic_steppe,yedishkul_area,GOL,,Area-level split (section 3.5.2-D).
+pontic_steppe,zaporizhia_area,GOL,,Area-level split (section 3.5.2-D).
+russia,*,RUS,KZN,Section 3.5.3 / remaining-Area Region table. Single-TAG Region (RUS). kazan_area is listed here because section 3.5.1 places Kazan (KZN) under Tartary; 1.37 has no tartary Region key. Level-3 chain: KZN -> NOG -> BSH.
+russia,kazan_area,KZN,RUS,"Section 3.5.1 Tartary row KZN; 1.37 has no tartary Region key, so it is listed under russia."
+poland,*,POL,PRU,Section 3.5.3 / remaining-Area Region table. Single-TAG Region (section 3.5.3). Level-3 chain: PRU -> LIT.
+ruthenia,*,RUT,POL,Section 3.5.3 / remaining-Area Region table. Single-TAG Region (section 3.5.3); fallback chain RUT -> POL -> RUS. Primary chain: RUT -> POL -> RUS. Level-3 chain: LIT.
+baltic,*,LIV,TEU,Section 3.5.3 / remaining-Area Region table. Area-level split (section 3.5.2-E). prussia_area is an alias row for the source table wording. Primary chain: LIV -> TEU. Level-3 chain: PRU.
+baltic,aukstaitija_area,LIV,TEU,Section 3.5.2-E: remaining Baltic Areas default to LIV; fallback TEU.
+baltic,curonia_area,LIV,,Area-level split (section 3.5.2-E). prussia_area is an alias row for the source table wording.
+baltic,east_prussia_area,PRU,,Area-level split (section 3.5.2-E). prussia_area is an alias row for the source table wording.
+baltic,estonia_area,LIV,,Area-level split (section 3.5.2-E). prussia_area is an alias row for the source table wording.
+baltic,livonia_area,LIV,,Area-level split (section 3.5.2-E). prussia_area is an alias row for the source table wording.
+baltic,prussia_area,PRU,,Area-level split (section 3.5.2-E). prussia_area is an alias row for the source table wording.
+baltic,samogitia_area,LIV,TEU,Section 3.5.2-E: remaining Baltic Areas default to LIV; fallback TEU.
+baltic,west_prussia_area,PRU,,Area-level split (section 3.5.2-E). prussia_area is an alias row for the source table wording.
+scandinavia,*,SWE,DAN,Section 3.5.4 level-3 priority chain (highest-dev approximation). Area-level split (section 3.5.2-F). Finland-group Areas are treated as Sweden-group; Iceland as Denmark-group. Primary chain: SWE -> DAN -> NOR.
+scandinavia,finland_area,SWE,,Area-level split (section 3.5.2-F). Finland-group Areas are treated as Sweden-group; Iceland as Denmark-group.
+scandinavia,gotaland_area,SWE,,Area-level split (section 3.5.2-F). Finland-group Areas are treated as Sweden-group; Iceland as Denmark-group.
+scandinavia,iceland_area,DAN,,Area-level split (section 3.5.2-F). Finland-group Areas are treated as Sweden-group; Iceland as Denmark-group.
+scandinavia,jylland_area,DAN,,Area-level split (section 3.5.2-F). Finland-group Areas are treated as Sweden-group; Iceland as Denmark-group.
+scandinavia,karelia_area,SWE,,Area-level split (section 3.5.2-F). Finland-group Areas are treated as Sweden-group; Iceland as Denmark-group.
+scandinavia,lappland_area,SWE,,Area-level split (section 3.5.2-F). Finland-group Areas are treated as Sweden-group; Iceland as Denmark-group.
+scandinavia,nord_norge_area,NOR,,Area-level split (section 3.5.2-F). Finland-group Areas are treated as Sweden-group; Iceland as Denmark-group.
+scandinavia,norrland_area,SWE,,Area-level split (section 3.5.2-F). Finland-group Areas are treated as Sweden-group; Iceland as Denmark-group.
+scandinavia,ostlandet_area,NOR,,Area-level split (section 3.5.2-F). Finland-group Areas are treated as Sweden-group; Iceland as Denmark-group.
+scandinavia,ostrobothnia_area,SWE,,Area-level split (section 3.5.2-F). Finland-group Areas are treated as Sweden-group; Iceland as Denmark-group.
+scandinavia,savolax_area,SWE,,Area-level split (section 3.5.2-F). Finland-group Areas are treated as Sweden-group; Iceland as Denmark-group.
+scandinavia,scania_area,DAN,,Area-level split (section 3.5.2-F). Finland-group Areas are treated as Sweden-group; Iceland as Denmark-group.
+scandinavia,sjaelland_area,DAN,,Area-level split (section 3.5.2-F). Finland-group Areas are treated as Sweden-group; Iceland as Denmark-group.
+scandinavia,smaland_area,SWE,,Area-level split (section 3.5.2-F). Finland-group Areas are treated as Sweden-group; Iceland as Denmark-group.
+scandinavia,svealand_area,SWE,,Area-level split (section 3.5.2-F). Finland-group Areas are treated as Sweden-group; Iceland as Denmark-group.
+scandinavia,tavastland_area,SWE,,Area-level split (section 3.5.2-F). Finland-group Areas are treated as Sweden-group; Iceland as Denmark-group.
+scandinavia,trondelag_area,NOR,,Area-level split (section 3.5.2-F). Finland-group Areas are treated as Sweden-group; Iceland as Denmark-group.
+scandinavia,vastmanland_area,SWE,,Area-level split (section 3.5.2-F). Finland-group Areas are treated as Sweden-group; Iceland as Denmark-group.
+scandinavia,vestlandet_area,NOR,,Area-level split (section 3.5.2-F). Finland-group Areas are treated as Sweden-group; Iceland as Denmark-group.
+north_germany,*,BRA,SAX,Section 3.5.4 level-3 priority chain (highest-dev approximation). Germany split (section 3.5.2-G). North Germany part; 1.37 uses north_germany instead of a single germany Region key. Primary chain: BRA -> SAX -> POM -> MKL -> HES -> THU -> HAN.
+north_germany,brandenburg_area,BRA,,Germany split (section 3.5.2-G). North Germany part; 1.37 uses north_germany instead of a single germany Region key.
+north_germany,hannover_area,HAN,,Germany split (section 3.5.2-G). North Germany part; 1.37 uses north_germany instead of a single germany Region key.
+north_germany,hesse_area,HES,,Germany split (section 3.5.2-G). North Germany part; 1.37 uses north_germany instead of a single germany Region key.
+north_germany,holstein_area,SHL,DAN,Holstein is grouped with the German Area rows; fallback DAN reflects its historical Danish link.
+north_germany,magdeburg_area,MAG,,Germany split (section 3.5.2-G). North Germany part; 1.37 uses north_germany instead of a single germany Region key.
+north_germany,mecklenburg_area,MKL,,Germany split (section 3.5.2-G). North Germany part; 1.37 uses north_germany instead of a single germany Region key.
+north_germany,pomerania_area,POM,,Germany split (section 3.5.2-G). North Germany part; 1.37 uses north_germany instead of a single germany Region key.
+north_germany,rhineland_area,KOL,,Germany split (section 3.5.2-G). North Germany part; 1.37 uses north_germany instead of a single germany Region key.
+north_germany,saxony_area,SAX,,Germany split (section 3.5.2-G). North Germany part; 1.37 uses north_germany instead of a single germany Region key.
+north_germany,silesia_area,SIL,,Germany split (section 3.5.2-G). North Germany part; 1.37 uses north_germany instead of a single germany Region key.
+north_germany,thuringia_area,THU,,Germany split (section 3.5.2-G). North Germany part; 1.37 uses north_germany instead of a single germany Region key.
+north_germany,westphalia_area,WES,,Germany split (section 3.5.2-G). North Germany part; 1.37 uses north_germany instead of a single germany Region key.
+south_germany,*,HAB,BAV,Section 3.5.4 level-3 priority chain (highest-dev approximation). Germany split (section 3.5.2-G). South Germany part. Primary chain: HAB -> BAV -> BOH -> WUR -> BAD -> SIL -> SWI.
+south_germany,alsace_area,ALS,,Germany split (section 3.5.2-G). South Germany part.
+south_germany,austria_area,HAB,,Germany split (section 3.5.2-G). South Germany part.
+south_germany,baden_area,BAD,,Germany split (section 3.5.2-G). South Germany part.
+south_germany,bavaria_area,BAV,,Germany split (section 3.5.2-G). South Germany part.
+south_germany,bohemia_area,BOH,,Germany split (section 3.5.2-G). South Germany part.
+south_germany,lorraine_area,LOR,,Germany split (section 3.5.2-G). South Germany part.
+south_germany,salzburg_area,SAL,,Germany split (section 3.5.2-G). South Germany part.
+south_germany,styria_area,STY,,Germany split (section 3.5.2-G). South Germany part.
+south_germany,switzerland_area,SWI,,Germany split (section 3.5.2-G). South Germany part.
+south_germany,tyrol_area,TYR,,Germany split (section 3.5.2-G). South Germany part.
+south_germany,wurttemberg_area,WUR,,Germany split (section 3.5.2-G). South Germany part.
+france,*,FRA,BUR,Section 3.5.3 / remaining-Area Region table. Single-TAG Region (section 3.5.3). Level-3 chain: BUR -> PRO.
+iberia,*,CAS,ARA,Section 3.5.4 level-3 priority chain (highest-dev approximation). Area-level split (section 3.5.2-H). Granada and Navarre are province-level names in 1.37; they map to the Upper/Lower Andalucia and Vasconia Areas. Primary chain: CAS -> ARA -> POR -> GRA -> NAV.
+iberia,alentejo_area,POR,,Area-level split (section 3.5.2-H). Granada and Navarre are province-level names in 1.37; they map to the Upper/Lower Andalucia and Vasconia Areas.
+iberia,aragon_area,ARA,,Area-level split (section 3.5.2-H). Granada and Navarre are province-level names in 1.37; they map to the Upper/Lower Andalucia and Vasconia Areas.
+iberia,asturias_area,CAS,,Area-level split (section 3.5.2-H). Granada and Navarre are province-level names in 1.37; they map to the Upper/Lower Andalucia and Vasconia Areas.
+iberia,baleares_area,ARA,,Area-level split (section 3.5.2-H). Granada and Navarre are province-level names in 1.37; they map to the Upper/Lower Andalucia and Vasconia Areas.
+iberia,beiras_area,POR,,Area-level split (section 3.5.2-H). Granada and Navarre are province-level names in 1.37; they map to the Upper/Lower Andalucia and Vasconia Areas.
+iberia,castile_area,CAS,,Area-level split (section 3.5.2-H). Granada and Navarre are province-level names in 1.37; they map to the Upper/Lower Andalucia and Vasconia Areas.
+iberia,castille_area,CAS,,Area-level split (section 3.5.2-H). Granada and Navarre are province-level names in 1.37; they map to the Upper/Lower Andalucia and Vasconia Areas.
+iberia,catalonia_area,ARA,,Area-level split (section 3.5.2-H). Granada and Navarre are province-level names in 1.37; they map to the Upper/Lower Andalucia and Vasconia Areas.
+iberia,extremadura_area,CAS,,Area-level split (section 3.5.2-H). Granada and Navarre are province-level names in 1.37; they map to the Upper/Lower Andalucia and Vasconia Areas.
+iberia,galicia_area,CAS,,Area-level split (section 3.5.2-H). Granada and Navarre are province-level names in 1.37; they map to the Upper/Lower Andalucia and Vasconia Areas.
+iberia,granada_area,GRA,CAS,Area-level split (section 3.5.2-H). Granada and Navarre are province-level names in 1.37; they map to the Upper/Lower Andalucia and Vasconia Areas.
+iberia,leon_area,CAS,,Area-level split (section 3.5.2-H). Granada and Navarre are province-level names in 1.37; they map to the Upper/Lower Andalucia and Vasconia Areas.
+iberia,lower_andalucia_area,GRA,CAS,Granada in section 3.5.2-H is a province; this Area maps to GRA with fallback CAS.
+iberia,navarra_area,NAV,CAS,Area-level split (section 3.5.2-H). Granada and Navarre are province-level names in 1.37; they map to the Upper/Lower Andalucia and Vasconia Areas.
+iberia,portugal_area,POR,,Area-level split (section 3.5.2-H). Granada and Navarre are province-level names in 1.37; they map to the Upper/Lower Andalucia and Vasconia Areas.
+iberia,toledo_area,CAS,,Area-level split (section 3.5.2-H). Granada and Navarre are province-level names in 1.37; they map to the Upper/Lower Andalucia and Vasconia Areas.
+iberia,upper_andalucia_area,GRA,CAS,Granada in section 3.5.2-H is a province; this Area maps to GRA with fallback CAS.
+iberia,valencia_area,ARA,,Area-level split (section 3.5.2-H). Granada and Navarre are province-level names in 1.37; they map to the Upper/Lower Andalucia and Vasconia Areas.
+iberia,vasconia_area,NAV,CAS,Navarra in section 3.5.2-H is a province; this Area maps to NAV with fallback CAS.
+italy,*,NAP,PAP,"Section 3.5.4 level-3 priority chain (highest-dev approximation). Area-level split (section 3.5.2-I). Alias rows cover naming variants (Papal/Lazio, Florence/Tuscany, Milan/Lombardy). Primary chain: NAP -> PAP -> VEN -> MIL -> TUS -> SAV -> SIC."
+italy,abruzzi_area,NAP,,"Area-level split (section 3.5.2-I). Alias rows cover naming variants (Papal/Lazio, Florence/Tuscany, Milan/Lombardy)."
+italy,apulia_area,NAP,,"Area-level split (section 3.5.2-I). Alias rows cover naming variants (Papal/Lazio, Florence/Tuscany, Milan/Lombardy)."
+italy,calabria_area,NAP,,"Area-level split (section 3.5.2-I). Alias rows cover naming variants (Papal/Lazio, Florence/Tuscany, Milan/Lombardy)."
+italy,campania_area,NAP,,"Area-level split (section 3.5.2-I). Alias rows cover naming variants (Papal/Lazio, Florence/Tuscany, Milan/Lombardy)."
+italy,corsica_area,COR,,"Area-level split (section 3.5.2-I). Alias rows cover naming variants (Papal/Lazio, Florence/Tuscany, Milan/Lombardy)."
+italy,florence_area,TUS,,Alias row for the Tuscany Area naming variant.
+italy,lazio_area,PAP,,Alias row for the Papal Area naming variant.
+italy,liguria_area,GEN,,"Area-level split (section 3.5.2-I). Alias rows cover naming variants (Papal/Lazio, Florence/Tuscany, Milan/Lombardy)."
+italy,lombardy_area,MIL,,"Area-level split (section 3.5.2-I). Alias rows cover naming variants (Papal/Lazio, Florence/Tuscany, Milan/Lombardy)."
+italy,marche_area,PAP,,"Area-level split (section 3.5.2-I). Alias rows cover naming variants (Papal/Lazio, Florence/Tuscany, Milan/Lombardy)."
+italy,milan_area,MIL,,Alias row for the Lombardy Area naming variant.
+italy,naples_area,NAP,,"Area-level split (section 3.5.2-I). Alias rows cover naming variants (Papal/Lazio, Florence/Tuscany, Milan/Lombardy)."
+italy,papal_area,PAP,,Alias row for the Papal Area naming variant.
+italy,piedmont_area,SAV,,"Area-level split (section 3.5.2-I). Alias rows cover naming variants (Papal/Lazio, Florence/Tuscany, Milan/Lombardy)."
+italy,romagna_area,PAP,,"Area-level split (section 3.5.2-I). Alias rows cover naming variants (Papal/Lazio, Florence/Tuscany, Milan/Lombardy)."
+italy,sardinia_area,SAR,,"Area-level split (section 3.5.2-I). Alias rows cover naming variants (Papal/Lazio, Florence/Tuscany, Milan/Lombardy)."
+italy,savoy_area,SAV,,"Area-level split (section 3.5.2-I). Alias rows cover naming variants (Papal/Lazio, Florence/Tuscany, Milan/Lombardy)."
+italy,sicily_area,SIC,,"Area-level split (section 3.5.2-I). Alias rows cover naming variants (Papal/Lazio, Florence/Tuscany, Milan/Lombardy)."
+italy,tuscany_area,TUS,,"Area-level split (section 3.5.2-I). Alias rows cover naming variants (Papal/Lazio, Florence/Tuscany, Milan/Lombardy)."
+italy,umbria_area,PAP,,"Area-level split (section 3.5.2-I). Alias rows cover naming variants (Papal/Lazio, Florence/Tuscany, Milan/Lombardy)."
+italy,venice_area,VEN,,"Area-level split (section 3.5.2-I). Alias rows cover naming variants (Papal/Lazio, Florence/Tuscany, Milan/Lombardy)."
+british_isles,*,ENG,SCO,Section 3.5.4 level-3 priority chain (highest-dev approximation). Area-level split (section 3.5.2-J). Region key british_isles is displayed as Britain in game. Primary chain: ENG -> SCO -> IRE.
+british_isles,connacht_area,IRE,,Area-level split (section 3.5.2-J). Region key british_isles is displayed as Britain in game.
+british_isles,east_anglia_area,ENG,,Area-level split (section 3.5.2-J). Region key british_isles is displayed as Britain in game.
+british_isles,east_midlands_area,ENG,,Area-level split (section 3.5.2-J). Region key british_isles is displayed as Britain in game.
+british_isles,england_area,ENG,,Area-level split (section 3.5.2-J). Region key british_isles is displayed as Britain in game.
+british_isles,highlands_area,SCO,,Area-level split (section 3.5.2-J). Region key british_isles is displayed as Britain in game.
+british_isles,ireland_area,IRE,,Area-level split (section 3.5.2-J). Region key british_isles is displayed as Britain in game.
+british_isles,leinster_area,IRE,,Area-level split (section 3.5.2-J). Region key british_isles is displayed as Britain in game.
+british_isles,london_area,ENG,,Area-level split (section 3.5.2-J). Region key british_isles is displayed as Britain in game.
+british_isles,lowlands_area,SCO,,Area-level split (section 3.5.2-J). Region key british_isles is displayed as Britain in game.
+british_isles,munster_area,IRE,,Area-level split (section 3.5.2-J). Region key british_isles is displayed as Britain in game.
+british_isles,northern_england_area,ENG,,Area-level split (section 3.5.2-J). Region key british_isles is displayed as Britain in game.
+british_isles,scotland_area,SCO,,Area-level split (section 3.5.2-J). Region key british_isles is displayed as Britain in game.
+british_isles,the_isles_area,SCO,,Area-level split (section 3.5.2-J). Region key british_isles is displayed as Britain in game.
+british_isles,ulster_area,IRE,,Area-level split (section 3.5.2-J). Region key british_isles is displayed as Britain in game.
+british_isles,wales_area,WLS,ENG,Area-level split (section 3.5.2-J). Region key british_isles is displayed as Britain in game.
+british_isles,wessex_area,ENG,,Area-level split (section 3.5.2-J). Region key british_isles is displayed as Britain in game.
+british_isles,west_midlands_area,ENG,,Area-level split (section 3.5.2-J). Region key british_isles is displayed as Britain in game.
+british_isles,yorkshire_area,ENG,,Area-level split (section 3.5.2-J). Region key british_isles is displayed as Britain in game.
+low_countries,*,HOL,FLA,Section 3.5.4 level-3 priority chain (highest-dev approximation). Vanilla Region not in section 3.5.1; covered because S3 requires all non-home Regions. Primary chain: HOL -> FLA -> BRB -> FRI -> GEL -> UTR -> LUX.
+low_countries,brabant_area,BRB,,Vanilla Region not in section 3.5.1; covered because S3 requires all non-home Regions.
+low_countries,flanders_area,FLA,,Vanilla Region not in section 3.5.1; covered because S3 requires all non-home Regions.
+low_countries,friesland_area,FRI,,Vanilla Region not in section 3.5.1; covered because S3 requires all non-home Regions.
+low_countries,gelre_area,GEL,,Vanilla Region not in section 3.5.1; covered because S3 requires all non-home Regions.
+low_countries,holland_area,HOL,,Vanilla Region not in section 3.5.1; covered because S3 requires all non-home Regions.
+low_countries,luxembourg_area,LUX,,Vanilla Region not in section 3.5.1; covered because S3 requires all non-home Regions.
+low_countries,utrecht_area,UTR,,Vanilla Region not in section 3.5.1; covered because S3 requires all non-home Regions.
+carpathia,*,HUN,TRA,Section 3.5.3 / remaining-Area Region table. Single-TAG Region (section 3.5.3). Level-3 chain: TRA -> MOL -> WAL.
+horn_of_africa,*,ADE,MAK,Section 3.5.4 level-3 priority chain (highest-dev approximation). Area-level split: Red Sea/Somali coast -> ADE; Nile upstream and Ethiopian interior -> MAK (section 3.5.1). Primary chain: ADE -> MAK.
+horn_of_africa,ajuuraan_area,ADE,,Area-level split: Red Sea/Somali coast -> ADE; Nile upstream and Ethiopian interior -> MAK (section 3.5.1).
+horn_of_africa,aussa_area,ADE,,Area-level split: Red Sea/Somali coast -> ADE; Nile upstream and Ethiopian interior -> MAK (section 3.5.1).
+horn_of_africa,central_ethiopia_area,MAK,,Area-level split: Red Sea/Somali coast -> ADE; Nile upstream and Ethiopian interior -> MAK (section 3.5.1).
+horn_of_africa,damot_area,MAK,,Area-level split: Red Sea/Somali coast -> ADE; Nile upstream and Ethiopian interior -> MAK (section 3.5.1).
+horn_of_africa,dongola_area,MAK,,Area-level split: Red Sea/Somali coast -> ADE; Nile upstream and Ethiopian interior -> MAK (section 3.5.1).
+horn_of_africa,hadiya_area,MAK,,Area-level split: Red Sea/Somali coast -> ADE; Nile upstream and Ethiopian interior -> MAK (section 3.5.1).
+horn_of_africa,ifat_area,ADE,,Area-level split: Red Sea/Somali coast -> ADE; Nile upstream and Ethiopian interior -> MAK (section 3.5.1).
+horn_of_africa,kaffa_area,MAK,,Area-level split: Red Sea/Somali coast -> ADE; Nile upstream and Ethiopian interior -> MAK (section 3.5.1).
+horn_of_africa,majeerteen_area,ADE,,Area-level split: Red Sea/Somali coast -> ADE; Nile upstream and Ethiopian interior -> MAK (section 3.5.1).
+horn_of_africa,mogadishu_area,ADE,,Area-level split: Red Sea/Somali coast -> ADE; Nile upstream and Ethiopian interior -> MAK (section 3.5.1).
+horn_of_africa,ogaden_area,ADE,,Area-level split: Red Sea/Somali coast -> ADE; Nile upstream and Ethiopian interior -> MAK (section 3.5.1).
+horn_of_africa,red_sea_coast_area,ADE,,Area-level split: Red Sea/Somali coast -> ADE; Nile upstream and Ethiopian interior -> MAK (section 3.5.1).
+horn_of_africa,sennar_area,MAK,,Area-level split: Red Sea/Somali coast -> ADE; Nile upstream and Ethiopian interior -> MAK (section 3.5.1).
+horn_of_africa,shewa_area,MAK,,Area-level split: Red Sea/Somali coast -> ADE; Nile upstream and Ethiopian interior -> MAK (section 3.5.1).
+horn_of_africa,somaliland_area,ADE,,Area-level split: Red Sea/Somali coast -> ADE; Nile upstream and Ethiopian interior -> MAK (section 3.5.1).
+horn_of_africa,tigray_area,ADE,,Area-level split: Red Sea/Somali coast -> ADE; Nile upstream and Ethiopian interior -> MAK (section 3.5.1).
+horn_of_africa,upper_nubia_area,MAK,,Area-level split: Red Sea/Somali coast -> ADE; Nile upstream and Ethiopian interior -> MAK (section 3.5.1).
+east_africa,*,SWA,KIL,"Section 3.5.3 / remaining-Area Region table. Single-TAG Region (section 3.5.3). If SWA is not releasable, section 3.5.4 applies. Level-3 chain: KIL -> MOG."
+niger,*,MAL,SON,Section 3.5.4 level-3 priority chain (highest-dev approximation). Area-level split (section 3.5.1 West Africa group). Primary chain: MAL -> SON -> HAU -> BEN.
+niger,air_area,SON,,Area-level split (section 3.5.1 West Africa group).
+niger,bambuk_area,MAL,,Area-level split (section 3.5.1 West Africa group).
+niger,gambia_area,MAL,,Area-level split (section 3.5.1 West Africa group).
+niger,hausa_area,HAU,,Area-level split (section 3.5.1 West Africa group).
+niger,jolof_area,MAL,,Area-level split (section 3.5.1 West Africa group).
+niger,kaarta_area,MAL,,Area-level split (section 3.5.1 West Africa group).
+niger,kano_area,HAU,,Area-level split (section 3.5.1 West Africa group).
+niger,katsina_area,HAU,,Area-level split (section 3.5.1 West Africa group).
+niger,kebbi_area,SON,,Area-level split (section 3.5.1 West Africa group).
+niger,mali_area,MAL,,Area-level split (section 3.5.1 West Africa group).
+niger,niger_delta_area,BEN,,Area-level split (section 3.5.1 West Africa group).
+niger,senegambia_area,MAL,,Area-level split (section 3.5.1 West Africa group).
+niger,songhai_area,SON,,Area-level split (section 3.5.1 West Africa group).
+niger,timbuktu_area,MAL,,Area-level split (section 3.5.1 West Africa group).
+niger,yoruba_area,BEN,,Area-level split (section 3.5.1 West Africa group).
+niger,zazzau_area,HAU,,Area-level split (section 3.5.1 West Africa group).
+guinea,*,MAL,BEN,Section 3.5.4 level-3 priority chain (highest-dev approximation). Area-level split (section 3.5.1 West Africa group). Primary chain: MAL -> BEN.
+guinea,benin_area,BEN,,Area-level split (section 3.5.1 West Africa group).
+guinea,cap_verde_area,MAL,,Area-level split (section 3.5.1 West Africa group).
+guinea,futa_jallon_area,MAL,,Area-level split (section 3.5.1 West Africa group).
+guinea,guinea_area,MAL,,Area-level split (section 3.5.1 West Africa group).
+guinea,gulf_of_guinea_area,MAL,,Area-level split (section 3.5.1 West Africa group).
+guinea,sao_tome_area,MAL,,Area-level split (section 3.5.1 West Africa group).
+guinea,west_african_coast_area,MAL,,Area-level split (section 3.5.1 West Africa group).
+sahel,*,HAU,SON,Section 3.5.4 level-3 priority chain (highest-dev approximation). Area-level split (section 3.5.1 West Africa group). Primary chain: HAU -> SON.
+sahel,baguirmi_area,HAU,,Area-level split (section 3.5.1 West Africa group).
+sahel,borgu_area,SON,,Area-level split (section 3.5.1 West Africa group).
+sahel,bornu_area,HAU,,Area-level split (section 3.5.1 West Africa group).
+sahel,dendi_area,SON,,Area-level split (section 3.5.1 West Africa group).
+sahel,kanem_area,HAU,,Area-level split (section 3.5.1 West Africa group).
+sahel,wadai_area,HAU,,Area-level split (section 3.5.1 West Africa group).
+central_africa,*,LUN,KON,Section 3.5.4 level-3 priority chain (highest-dev approximation). Area-level split (section 3.5.1 Central/South Africa group). Primary chain: LUN -> KON.
+central_africa,buha_area,KON,,Area-level split (section 3.5.1 Central/South Africa group).
+central_africa,bunyoro_area,KON,,Area-level split (section 3.5.1 Central/South Africa group).
+central_africa,buzinza_area,KON,,Area-level split (section 3.5.1 Central/South Africa group).
+central_africa,chokwe_area,LUN,,Area-level split (section 3.5.1 Central/South Africa group).
+central_africa,kenya_area,KON,,Area-level split (section 3.5.1 Central/South Africa group).
+central_africa,luba_area,LUN,,Area-level split (section 3.5.1 Central/South Africa group).
+central_africa,rwanda_area,KON,,Area-level split (section 3.5.1 Central/South Africa group).
+central_africa,sankuru_area,LUN,,Area-level split (section 3.5.1 Central/South Africa group).
+central_africa,shaba_area,LUN,,Area-level split (section 3.5.1 Central/South Africa group).
+central_africa,tanzania_area,KON,,Area-level split (section 3.5.1 Central/South Africa group).
+central_africa,uganda_area,KON,,Area-level split (section 3.5.1 Central/South Africa group).
+central_africa,zambia_area,LUN,,Area-level split (section 3.5.1 Central/South Africa group).
+congo,*,KON,,Section 3.5.4 level-3 priority chain (highest-dev approximation). Area-level split (section 3.5.1 Central/South Africa group).
+congo,angola_area,KON,,Area-level split (section 3.5.1 Central/South Africa group).
+congo,kasai_area,KON,,Area-level split (section 3.5.1 Central/South Africa group).
+congo,kongo_area,KON,,Area-level split (section 3.5.1 Central/South Africa group).
+congo,kongolese_coast_area,KON,,Area-level split (section 3.5.1 Central/South Africa group).
+congo,lower_kasai_area,KON,,Area-level split (section 3.5.1 Central/South Africa group).
+congo,matamba_area,KON,,Area-level split (section 3.5.1 Central/South Africa group).
+south_africa,*,ZIM,,Section 3.5.4 level-3 priority chain (highest-dev approximation). Area-level split (section 3.5.1 Central/South Africa group).
+south_africa,cape_area,ZIM,,Area-level split (section 3.5.1 Central/South Africa group).
+south_africa,natal_area,ZIM,,Area-level split (section 3.5.1 Central/South Africa group).
+south_africa,sofala_area,ZIM,,Area-level split (section 3.5.1 Central/South Africa group).
+south_africa,transvaal_area,ZIM,,Area-level split (section 3.5.1 Central/South Africa group).
+south_africa,zimbabwe_area,ZIM,,Area-level split (section 3.5.1 Central/South Africa group).
+central_asia,*,BUK,CHG,Section 3.5.4 level-3 priority chain (highest-dev approximation). Area-level split (section 3.5.1). nogai_area also represents the Tartary NOG row; 1.37 has no tartary Region key. Primary chain: BUK -> CHG -> KAZ -> NOG.
+central_asia,arys_area,CHG,,Area-level split (section 3.5.1). nogai_area also represents the Tartary NOG row; 1.37 has no tartary Region key.
+central_asia,balchash_area,KAZ,,Area-level split (section 3.5.1). nogai_area also represents the Tartary NOG row; 1.37 has no tartary Region key.
+central_asia,central_altishahr_area,CHG,,Area-level split (section 3.5.1). nogai_area also represents the Tartary NOG row; 1.37 has no tartary Region key.
+central_asia,ferghana_area,BUK,,Area-level split (section 3.5.1). nogai_area also represents the Tartary NOG row; 1.37 has no tartary Region key.
+central_asia,jetysuu_area,CHG,,Area-level split (section 3.5.1). nogai_area also represents the Tartary NOG row; 1.37 has no tartary Region key.
+central_asia,kashgaria_area,CHG,,Area-level split (section 3.5.1). nogai_area also represents the Tartary NOG row; 1.37 has no tartary Region key.
+central_asia,kazakhstan_area,KAZ,,Area-level split (section 3.5.1). nogai_area also represents the Tartary NOG row; 1.37 has no tartary Region key.
+central_asia,khiva_area,KAZ,,Area-level split (section 3.5.1). nogai_area also represents the Tartary NOG row; 1.37 has no tartary Region key.
+central_asia,khuttalan_area,BUK,,Area-level split (section 3.5.1). nogai_area also represents the Tartary NOG row; 1.37 has no tartary Region key.
+central_asia,kyzylkum_area,BUK,,Area-level split (section 3.5.1). nogai_area also represents the Tartary NOG row; 1.37 has no tartary Region key.
+central_asia,lower_yik_area,KAZ,,Area-level split (section 3.5.1). nogai_area also represents the Tartary NOG row; 1.37 has no tartary Region key.
+central_asia,nogai_area,NOG,,"Section 3.5.1 Tartary row NOG; 1.37 has no tartary Region key, so it is listed under central_asia."
+central_asia,shanshan_area,CHG,,Area-level split (section 3.5.1). nogai_area also represents the Tartary NOG row; 1.37 has no tartary Region key.
+central_asia,syr_darya_area,KAZ,,Area-level split (section 3.5.1). nogai_area also represents the Tartary NOG row; 1.37 has no tartary Region key.
+central_asia,transcaspia_area,BUK,,Area-level split (section 3.5.1). nogai_area also represents the Tartary NOG row; 1.37 has no tartary Region key.
+central_asia,transoxiana_area,BUK,,Area-level split (section 3.5.1). nogai_area also represents the Tartary NOG row; 1.37 has no tartary Region key.
+mongolia,*,MNG,KHA,Section 3.5.3 / remaining-Area Region table. Single-TAG Region (section 3.5.3). Level-3 chain: KHA.
+manchuria,*,MCH,JUR,"Section 3.5.3 / remaining-Area Region table. Single-TAG Region (section 3.5.3). If MCH cannot be formed, section 3.5.4 applies. Level-3 chain: JUR."
+siberia,*,SIB,,"Section 3.5.3 / remaining-Area Region table. Single-TAG Region (section 3.5.3). If SIB cannot be released, section 3.5.4 applies."
+tibet,*,TIB,,Section 3.5.3 / remaining-Area Region table. Vanilla Region not listed in section 3.5.1; covered because S3 requires all non-home Regions.
+ural,*,BSH,NOG,Section 3.5.3 / remaining-Area Region table. Vanilla Region not listed in section 3.5.1; covered because S3 requires all non-home Regions. Level-3 chain: NOG -> KZN.
+bengal,*,BNG,ORI,Section 3.5.4 level-3 priority chain (highest-dev approximation). Bengal Region area split (section 3.5.1 India group). Primary chain: BNG -> ORI -> ASS.
+bengal,assam_area,ASS,BNG,Bengal Region area split (section 3.5.1 India group).
+bengal,east_bengal_area,BNG,,Bengal Region area split (section 3.5.1 India group).
+bengal,garjat_area,ORI,BNG,Bengal Region area split (section 3.5.1 India group).
+bengal,gaur_area,BNG,,Bengal Region area split (section 3.5.1 India group).
+bengal,jharkhand_area,BNG,,Bengal Region area split (section 3.5.1 India group).
+bengal,naga_hills_area,ASS,BNG,Bengal Region area split (section 3.5.1 India group).
+bengal,north_bengal_area,BNG,,Bengal Region area split (section 3.5.1 India group).
+bengal,orissa_area,ORI,BNG,Bengal Region area split (section 3.5.1 India group).
+bengal,tripura_area,ASS,BNG,Bengal Region area split (section 3.5.1 India group).
+bengal,upper_mahanadi_area,BNG,,Bengal Region area split (section 3.5.1 India group).
+bengal,west_bengal_area,BNG,,Bengal Region area split (section 3.5.1 India group).
+hindustan,*,DLH,JAU,Section 3.5.4 level-3 priority chain (highest-dev approximation). Hindustan Region area split (section 3.5.1 India group). Primary chain: DLH -> JAU -> MLW -> NEP -> KSH -> BNG.
+hindustan,baghelkhand_area,MLW,,Hindustan Region area split (section 3.5.1 India group).
+hindustan,baisi_rajya_area,MLW,,Hindustan Region area split (section 3.5.1 India group).
+hindustan,bihar_area,JAU,BNG,Hindustan Region area split (section 3.5.1 India group).
+hindustan,bundelkhand_area,MLW,,Hindustan Region area split (section 3.5.1 India group).
+hindustan,gird_area,DLH,,Hindustan Region area split (section 3.5.1 India group).
+hindustan,himalayan_hills_area,NEP,,Hindustan Region area split (section 3.5.1 India group).
+hindustan,kashmir_area,KSH,,Hindustan Region area split (section 3.5.1 India group).
+hindustan,katehar_area,MLW,,Hindustan Region area split (section 3.5.1 India group).
+hindustan,lahore_area,DLH,,Hindustan Region area split (section 3.5.1 India group).
+hindustan,lower_doab_area,DLH,,Hindustan Region area split (section 3.5.1 India group).
+hindustan,mithila_area,JAU,BNG,Hindustan Region area split (section 3.5.1 India group).
+hindustan,multan_area,DLH,,Hindustan Region area split (section 3.5.1 India group).
+hindustan,nepal_area,NEP,,Hindustan Region area split (section 3.5.1 India group).
+hindustan,oudh_area,JAU,,Hindustan Region area split (section 3.5.1 India group).
+hindustan,purvanchal_area,JAU,,Hindustan Region area split (section 3.5.1 India group).
+hindustan,sind_sagar_area,BNG,,Hindustan Region area split (section 3.5.1 India group).
+hindustan,sirhind_area,DLH,,Hindustan Region area split (section 3.5.1 India group).
+hindustan,upper_doab_area,DLH,,Hindustan Region area split (section 3.5.1 India group).
+deccan,*,BAH,VIJ,Section 3.5.4 level-3 priority chain (highest-dev approximation). Deccan Region area split (section 3.5.1 India group). Primary chain: BAH -> VIJ.
+deccan,ahmednagar_area,BAH,,Deccan Region area split (section 3.5.1 India group).
+deccan,berar_area,BAH,,Deccan Region area split (section 3.5.1 India group).
+deccan,desh_area,BAH,,Deccan Region area split (section 3.5.1 India group).
+deccan,gondwana_area,BAH,,Deccan Region area split (section 3.5.1 India group).
+deccan,kanara_area,VIJ,,Deccan Region area split (section 3.5.1 India group).
+deccan,konkan_area,VIJ,,Deccan Region area split (section 3.5.1 India group).
+deccan,maidan_area,BAH,,Deccan Region area split (section 3.5.1 India group).
+deccan,malabar_area,VIJ,,Deccan Region area split (section 3.5.1 India group).
+deccan,mysore_area,VIJ,,Deccan Region area split (section 3.5.1 India group).
+deccan,north_telingana_area,BAH,,Deccan Region area split (section 3.5.1 India group).
+deccan,raichur_doab_area,VIJ,,Deccan Region area split (section 3.5.1 India group).
+deccan,rayalaseema_area,VIJ,,Deccan Region area split (section 3.5.1 India group).
+deccan,south_telingana_area,BAH,,Deccan Region area split (section 3.5.1 India group).
+west_india,*,GUJ,MLW,Section 3.5.4 level-3 priority chain (highest-dev approximation). West India Region area split (section 3.5.1 India group). Primary chain: GUJ -> MLW -> SND -> BAL.
+west_india,baluchistan_area,BAL,,West India Region area split (section 3.5.1 India group).
+west_india,gujarat_area,GUJ,,West India Region area split (section 3.5.1 India group).
+west_india,kathiawar_area,GUJ,,West India Region area split (section 3.5.1 India group).
+west_india,kutch_area,GUJ,,West India Region area split (section 3.5.1 India group).
+west_india,malwa_area,MLW,,West India Region area split (section 3.5.1 India group).
+west_india,mewar_area,MLW,,West India Region area split (section 3.5.1 India group).
+west_india,sindh_area,SND,,West India Region area split (section 3.5.1 India group).
+coromandel,*,VIJ,MDU,Section 3.5.4 level-3 priority chain (highest-dev approximation). Coromandel Region area split (section 3.5.1 India group). Primary chain: VIJ -> MDU -> CEY.
+coromandel,andhra_area,VIJ,,Coromandel Region area split (section 3.5.1 India group).
+coromandel,kongu_area,VIJ,,Coromandel Region area split (section 3.5.1 India group).
+coromandel,madu_area,MDU,VIJ,Alias row for the Madura Area naming variant.
+coromandel,madura_area,MDU,VIJ,Alias row for the Madura Area naming variant.
+coromandel,north_carnatic_area,VIJ,,Coromandel Region area split (section 3.5.1 India group).
+coromandel,north_lanka_area,CEY,,Coromandel Region area split (section 3.5.1 India group).
+coromandel,south_carnatic_area,VIJ,,Coromandel Region area split (section 3.5.1 India group).
+coromandel,south_lanka_area,CEY,,Coromandel Region area split (section 3.5.1 India group).
+coromandel,tanjore_area,VIJ,,Coromandel Region area split (section 3.5.1 India group).
+north_china,*,MNG,,Section 3.5.4 level-3 priority chain (highest-dev approximation). China group (section 3.5.1): default MNG; area rows are explicit for auditability.
+north_china,hebei_area,MNG,,China group (section 3.5.1): default MNG; area rows are explicit for auditability.
+north_china,henan_area,MNG,,China group (section 3.5.1): default MNG; area rows are explicit for auditability.
+north_china,huai_area,MNG,,China group (section 3.5.1): default MNG; area rows are explicit for auditability.
+north_china,shandong_area,MNG,,China group (section 3.5.1): default MNG; area rows are explicit for auditability.
+north_china,shanxi_area,MNG,,China group (section 3.5.1): default MNG; area rows are explicit for auditability.
+south_china,*,MNG,,Section 3.5.4 level-3 priority chain (highest-dev approximation). China group (section 3.5.1): default MNG.
+south_china,fujian_area,MNG,,China group (section 3.5.1): default MNG.
+south_china,guangdong_area,MNG,,China group (section 3.5.1): default MNG.
+south_china,guangxi_area,MNG,,China group (section 3.5.1): default MNG.
+south_china,huguang_area,MNG,,China group (section 3.5.1): default MNG.
+south_china,jiangnan_area,MNG,,China group (section 3.5.1): default MNG.
+south_china,jiangxi_area,MNG,,China group (section 3.5.1): default MNG.
+south_china,zhejiang_area,MNG,,China group (section 3.5.1): default MNG.
+xinan,*,MNG,,Section 3.5.4 level-3 priority chain (highest-dev approximation). China group (section 3.5.1): default MNG.
+xinan,guizhou_area,MNG,,China group (section 3.5.1): default MNG.
+xinan,sichuan_area,MNG,,China group (section 3.5.1): default MNG.
+xinan,yunnan_area,MNG,,China group (section 3.5.1): default MNG.
+japan,*,JAP,,"Section 3.5.3 / remaining-Area Region table. Single-TAG Region (section 3.5.3). If JAP cannot be released, section 3.5.4 applies."
+korea,*,KOR,,Section 3.5.3 / remaining-Area Region table. Single-TAG Region (section 3.5.3).
+indochina,*,SIA,DAI,Section 3.5.4 level-3 priority chain (highest-dev approximation). Area-level split (section 3.5.1 Indochina group). Primary chain: SIA -> DAI -> CHA -> LAN -> KHM.
+indochina,angkor_area,KHM,SIA,Area-level split (section 3.5.1 Indochina group).
+indochina,annam_area,DAI,,Area-level split (section 3.5.1 Indochina group).
+indochina,cambodia_area,KHM,SIA,Area-level split (section 3.5.1 Indochina group).
+indochina,central_thailand_area,SIA,,Area-level split (section 3.5.1 Indochina group).
+indochina,champa_area,CHA,,Area-level split (section 3.5.1 Indochina group).
+indochina,chiang_mai_area,SIA,,Area-level split (section 3.5.1 Indochina group).
+indochina,khorat_area,SIA,,Area-level split (section 3.5.1 Indochina group).
+indochina,luang_prabang_area,LAN,SIA,Area-level split (section 3.5.1 Indochina group).
+indochina,mekong_area,KHM,SIA,Area-level split (section 3.5.1 Indochina group).
+malaya,*,MLC,,Section 3.5.4 level-3 priority chain (highest-dev approximation). Area-level split (section 3.5.1 Malaya group). MLC requires version validation (R14).
+malaya,johor_area,MLC,,Area-level split (section 3.5.1 Malaya group). MLC requires version validation (R14).
+malaya,kedah_area,MLC,,Area-level split (section 3.5.1 Malaya group). MLC requires version validation (R14).
+malaya,kelantan_area,MLC,,Area-level split (section 3.5.1 Malaya group). MLC requires version validation (R14).
+malaya,malacca_area,MLC,,Area-level split (section 3.5.1 Malaya group). MLC requires version validation (R14).
+malaya,pahang_area,MLC,,Area-level split (section 3.5.1 Malaya group). MLC requires version validation (R14).
+malaya,patani_area,MLC,,Area-level split (section 3.5.1 Malaya group). MLC requires version validation (R14).
+malaya,perak_area,MLC,,Area-level split (section 3.5.1 Malaya group). MLC requires version validation (R14).
+malaya,selangor_area,MLC,,Area-level split (section 3.5.1 Malaya group). MLC requires version validation (R14).
+malaya,terengganu_area,MLC,,Area-level split (section 3.5.1 Malaya group). MLC requires version validation (R14).
+moluccas,*,MAJ,,Section 3.5.4 level-3 priority chain (highest-dev approximation). Area-level split (section 3.5.1 East Indies group).
+moluccas,ambon_area,MAJ,,Area-level split (section 3.5.1 East Indies group).
+moluccas,buru_area,MAJ,,Area-level split (section 3.5.1 East Indies group).
+moluccas,halmahera_area,MAJ,,Area-level split (section 3.5.1 East Indies group).
+moluccas,moluccas_area,MAJ,,Area-level split (section 3.5.1 East Indies group).
+moluccas,ternate_area,MAJ,,Area-level split (section 3.5.1 East Indies group).
+indonesia,*,MAJ,,Section 3.5.4 level-3 priority chain (highest-dev approximation). Area-level split (section 3.5.1 East Indies group).
+indonesia,bali_area,MAJ,,Area-level split (section 3.5.1 East Indies group).
+indonesia,borneo_area,MAJ,,Area-level split (section 3.5.1 East Indies group).
+indonesia,java_area,MAJ,,Area-level split (section 3.5.1 East Indies group).
+indonesia,lampung_area,MAJ,,Area-level split (section 3.5.1 East Indies group).
+indonesia,sulawesi_area,MAJ,,Area-level split (section 3.5.1 East Indies group).
+indonesia,sumatra_area,MAJ,,Area-level split (section 3.5.1 East Indies group).
+burma,*,BUR,AVA,Section 3.5.4 level-3 priority chain (highest-dev approximation). Burma Region area split (section 3.5.1). Primary chain: BUR -> AVA.
+burma,central_burma_area,BUR,,Burma Region area split (section 3.5.1).
+burma,chindwin_area,BUR,,Burma Region area split (section 3.5.1).
+burma,kachin_area,BUR,,Burma Region area split (section 3.5.1).
+burma,karenni_area,BUR,,Burma Region area split (section 3.5.1).
+burma,lower_burma_area,BUR,,Burma Region area split (section 3.5.1).
+burma,rakhine_area,BUR,,Burma Region area split (section 3.5.1).
+burma,shan_hills_area,BUR,,Burma Region area split (section 3.5.1).
+burma,upper_burma_area,BUR,,Burma Region area split (section 3.5.1).
+northeast,*,IRO,,Section 3.5.4 level-3 priority chain (highest-dev approximation). North America group (section 3.5.1): IRO / other native tags.
+northeast,iroquois_area,IRO,,North America group (section 3.5.1): IRO / other native tags.
+northeast,mid_atlantic_area,IRO,,North America group (section 3.5.1): IRO / other native tags.
+northeast,new_england_area,IRO,,North America group (section 3.5.1): IRO / other native tags.
+northeast,virginia_area,IRO,,North America group (section 3.5.1): IRO / other native tags.
+southeast,*,CHE,CRE,Section 3.5.4 level-3 priority chain (highest-dev approximation). North America group (section 3.5.1). Primary chain: CHE -> CRE.
+southeast,carolina_area,CHE,,North America group (section 3.5.1).
+southeast,cherokee_area,CHE,,North America group (section 3.5.1).
+southeast,creek_area,CRE,,North America group (section 3.5.1).
+southeast,florida_area,CHE,,North America group (section 3.5.1).
+great_plains,*,SIO,,Section 3.5.4 level-3 priority chain (highest-dev approximation). North America group (section 3.5.1).
+great_plains,iowa_area,SIO,,North America group (section 3.5.1).
+great_plains,kansas_area,SIO,,North America group (section 3.5.1).
+great_plains,sioux_area,SIO,,North America group (section 3.5.1).
+great_lakes,*,IRO,HUR,Section 3.5.4 level-3 priority chain (highest-dev approximation). North America group (section 3.5.1). Primary chain: IRO -> HUR -> ILL.
+great_lakes,huron_area,HUR,IRO,North America group (section 3.5.1).
+great_lakes,illinois_area,ILL,IRO,North America group (section 3.5.1).
+great_lakes,michigan_area,IRO,,North America group (section 3.5.1).
+hudson_bay,*,CRE,,Section 3.5.4 level-3 priority chain (highest-dev approximation). North America group (section 3.5.1).
+canada,*,IRO,,Section 3.5.4 level-3 priority chain (highest-dev approximation). North America group (section 3.5.1).
+cascadia,*,IRO,,Section 3.5.4 level-3 priority chain (highest-dev approximation). North America group (section 3.5.1).
+california,*,IRO,,Section 3.5.4 level-3 priority chain (highest-dev approximation). North America group (section 3.5.1).
+rio_grande,*,IRO,,Section 3.5.4 level-3 priority chain (highest-dev approximation). North America group (section 3.5.1).
+mexico,*,AZT,,Section 3.5.4 level-3 priority chain (highest-dev approximation). North America group (section 3.5.1): AZT.
+mexico,guerrero_area,AZT,,North America group (section 3.5.1): AZT.
+mexico,mexico_area,AZT,,North America group (section 3.5.1): AZT.
+mexico,oaxaca_area,AZT,,North America group (section 3.5.1): AZT.
+central_america,*,MAY,,Section 3.5.4 level-3 priority chain (highest-dev approximation). North America group (section 3.5.1): MAY.
+central_america,chiapas_area,MAY,,North America group (section 3.5.1): MAY.
+central_america,guatemala_area,MAY,,North America group (section 3.5.1): MAY.
+central_america,honduras_area,MAY,,North America group (section 3.5.1): MAY.
+central_america,nicaragua_area,MAY,,North America group (section 3.5.1): MAY.
+caribbeans,*,MAY,,Section 3.5.4 level-3 priority chain (highest-dev approximation). North America group (section 3.5.1). No vanilla native tag in most Areas; section 3.5.4 applies.
+brazil,*,TUP,,Section 3.5.4 level-3 priority chain (highest-dev approximation). South America group (section 3.5.1).
+colombia,*,MUI,,Section 3.5.4 level-3 priority chain (highest-dev approximation). South America group (section 3.5.1): MUI.
+colombia,bogota_area,MUI,,South America group (section 3.5.1): MUI.
+colombia,muisca_area,MUI,,South America group (section 3.5.1): MUI.
+colombia,popayan_area,MUI,,South America group (section 3.5.1): MUI.
+peru,*,INC,,Section 3.5.4 level-3 priority chain (highest-dev approximation). South America group (section 3.5.1): INC.
+peru,cusco_area,INC,,South America group (section 3.5.1): INC.
+peru,inca_area,INC,,South America group (section 3.5.1): INC.
+upper_peru,*,INC,,Section 3.5.4 level-3 priority chain (highest-dev approximation). South America group (section 3.5.1): INC.
+la_plata,*,GUA,,Section 3.5.4 level-3 priority chain (highest-dev approximation). South America group (section 3.5.1): GUA.
+la_plata,guarani_area,GUA,,South America group (section 3.5.1): GUA.
+la_plata,paraguay_area,GUA,,South America group (section 3.5.1): GUA.
+australia,brisbane_area,,,No vanilla releasable TAG mapped; section 3.5.4 level 4 applies (no trigger). Oceania/Australia group (section 3.5.1). Areas with no vanilla releasable TAG fall through to section 3.5.4 and then do not trigger.
+australia,capricornia_area,,,No vanilla releasable TAG mapped; section 3.5.4 level 4 applies (no trigger). Oceania/Australia group (section 3.5.1). Areas with no vanilla releasable TAG fall through to section 3.5.4 and then do not trigger.
+australia,illawara_area,,,No vanilla releasable TAG mapped; section 3.5.4 level 4 applies (no trigger). Oceania/Australia group (section 3.5.1). Areas with no vanilla releasable TAG fall through to section 3.5.4 and then do not trigger.
+australia,new_south_wales_area,,,No vanilla releasable TAG mapped; section 3.5.4 level 4 applies (no trigger). Oceania/Australia group (section 3.5.1). Areas with no vanilla releasable TAG fall through to section 3.5.4 and then do not trigger.
+australia,perth_area,,,No vanilla releasable TAG mapped; section 3.5.4 level 4 applies (no trigger). Oceania/Australia group (section 3.5.1). Areas with no vanilla releasable TAG fall through to section 3.5.4 and then do not trigger.
+australia,pilbara_area,,,No vanilla releasable TAG mapped; section 3.5.4 level 4 applies (no trigger). Oceania/Australia group (section 3.5.1). Areas with no vanilla releasable TAG fall through to section 3.5.4 and then do not trigger.
+australia,princeland_area,,,No vanilla releasable TAG mapped; section 3.5.4 level 4 applies (no trigger). Oceania/Australia group (section 3.5.1). Areas with no vanilla releasable TAG fall through to section 3.5.4 and then do not trigger.
+australia,queensland_area,,,No vanilla releasable TAG mapped; section 3.5.4 level 4 applies (no trigger). Oceania/Australia group (section 3.5.1). Areas with no vanilla releasable TAG fall through to section 3.5.4 and then do not trigger.
+australia,tasmania_area,,,No vanilla releasable TAG mapped; section 3.5.4 level 4 applies (no trigger). Oceania/Australia group (section 3.5.1). Areas with no vanilla releasable TAG fall through to section 3.5.4 and then do not trigger.
+australia,top_end_area,,,No vanilla releasable TAG mapped; section 3.5.4 level 4 applies (no trigger). Oceania/Australia group (section 3.5.1). Areas with no vanilla releasable TAG fall through to section 3.5.4 and then do not trigger.
+australia,victoria_area,,,No vanilla releasable TAG mapped; section 3.5.4 level 4 applies (no trigger). Oceania/Australia group (section 3.5.1). Areas with no vanilla releasable TAG fall through to section 3.5.4 and then do not trigger.
+oceania,fiji_area,,,No vanilla releasable TAG mapped; section 3.5.4 level 4 applies (no trigger). Oceania/Australia group (section 3.5.1). No vanilla releasable TAG: section 3.5.4 level 4 applies.
+oceania,hawaii_area,,,No vanilla releasable TAG mapped; section 3.5.4 level 4 applies (no trigger). Oceania/Australia group (section 3.5.1). No vanilla releasable TAG: section 3.5.4 level 4 applies.
+oceania,maori_area,,,No vanilla releasable TAG mapped; section 3.5.4 level 4 applies (no trigger). Oceania/Australia group (section 3.5.1). No vanilla releasable TAG: section 3.5.4 level 4 applies.
+oceania,melanesia_area,,,No vanilla releasable TAG mapped; section 3.5.4 level 4 applies (no trigger). Oceania/Australia group (section 3.5.1). No vanilla releasable TAG: section 3.5.4 level 4 applies.
+oceania,micronesia_area,,,No vanilla releasable TAG mapped; section 3.5.4 level 4 applies (no trigger). Oceania/Australia group (section 3.5.1). No vanilla releasable TAG: section 3.5.4 level 4 applies.
+oceania,polynesia_area,,,No vanilla releasable TAG mapped; section 3.5.4 level 4 applies (no trigger). Oceania/Australia group (section 3.5.1). No vanilla releasable TAG: section 3.5.4 level 4 applies.

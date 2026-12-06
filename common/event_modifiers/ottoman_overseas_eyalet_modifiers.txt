@@ -1,0 +1,9 @@
+# Ottoman Eyalet Expansion - event modifiers
+ottoman_overseas_eyalet_administration = {
+	# Overseas administration cost (C4: no positive global_tax_modifier).
+	global_tax_modifier = -0.05
+	# Manpower-oriented reference feature from the overseas-vassal model (C4).
+	land_forcelimit_modifier = 0.05
+	# Diplomatic friction of distant enfranchisement.
+	diplomatic_reputation = -1
+}
