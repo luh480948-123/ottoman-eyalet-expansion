@@ -1,6 +1,6 @@
 # Ottoman Eyalet Expansion
 
-EU4 1.37.x mod (requires Domination) that adds a decision-driven overseas Core Eyalet channel for the Ottomans (TUR) and Rum (RUM).
+EU4 1.37.x mod (requires Domination) that adds two decision-driven overseas governance channels for the Ottomans (TUR) and Rum (RUM): release a Core Eyalet, or transfer the province to an existing Core Eyalet that already administers its Area or Region.
 
 ## Declaration
 
@@ -11,7 +11,53 @@ EU4 1.37.x mod (requires Domination) that adds a decision-driven overseas Core E
 - Applies to TUR and RUM only.
 - Acts on provinces that are both owned and cored by ROOT.
 - Does not overwrite `missions/`, vanilla eyalet event files, or `common/subject_types/`.
-- Produces Core Eyalets (`core_eyalet`) and keeps all vanilla Core Eyalet behaviour: they cannot be called into offensive wars, can be diplomatically annexed, have a 10-year integration cooldown and 75% integration cost.
+- Produces Core Eyalets (`core_eyalet`) with the first decision and keeps all vanilla Core Eyalet behaviour: they cannot be called into offensive wars, can be diplomatically annexed, have a 10-year integration cooldown and 75% integration cost. The second decision instead transfers the province to an already existing Core Eyalet.
+
+## Decision and trigger conditions
+
+The mod provides two player-only country decisions in `decisions/ottoman_overseas_eyalet_decisions.txt`. The AI never takes either (`ai_will_do = { factor = 0 }`).
+
+### Establish an Overseas Core Eyalet (`ottoman_expand_core_eyalet`)
+
+**Visibility (`potential`)**
+
+- Country is TUR or RUM.
+- Domination is active.
+- The decision is always visible; it is no longer hidden for lacking an eligible province or for being at war.
+
+**Clickable (`allow`)**
+
+- No war or peace condition: the decision can be clicked during a war.
+- At least one owned core province exists outside Anatolia and the Balkans with all of the following: development at most 100, owner is not a subject, and a target TAG can be resolved from the Area table or the fallback chain.
+
+**Condition change note**: the explicit `NOT = { is_at_war = yes }` conditions and the 12-month peace clock were both removed, so the decision is visible and clickable at any time, including during a war.
+
+**Effect when clicked**
+
+- One eligible province is selected at random.
+- The selected province and the other eligible ROOT core provinces in its Area are released as a `core_eyalet` of the resolved target TAG. Whole-Area transfer never crosses an Area boundary and never includes Anatolia or the Balkans.
+- ROOT cores are removed. An existing ROOT Core Eyalet receives the province(s); an existing non-ROOT target causes the province to be skipped.
+- A newly created subject has its capital moved to the selected province.
+- ROOT receives `ottoman_overseas_eyalet_administration` for 10 years.
+
+### Transfer to Existing Eyalet (`ottoman_assign_administrative_region`)
+
+**Visibility (`potential`)**
+
+- Country is TUR or RUM.
+- Domination is active.
+- Always visible; no war or eligible-province hiding.
+
+**Clickable (`allow`)**
+
+- At least one owned core province exists outside Anatolia and the Balkans with development at most 100, a non-subject owner, and an already existing ROOT Core Eyalet for its Area or Region.
+
+**Effect when clicked**
+
+- One eligible province is selected at random.
+- The province is transferred to the existing ROOT Core Eyalet that administers its Area or Region; ROOT loses its core on that province.
+- No new subject is created, no permanent province modifier is applied, and an existing subject keeps its capital.
+- If the Area or Region has no existing ROOT Core Eyalet, the province is not eligible; use the Core Eyalet decision first.
 
 ## Files
 
@@ -20,7 +66,6 @@ descriptor.mod
 decisions/ottoman_overseas_eyalet_decisions.txt
 common/event_modifiers/ottoman_overseas_eyalet_modifiers.txt
 common/scripted_triggers/ottoman_eyalet_mapping_triggers.txt
-common/on_actions/ottoman_overseas_eyalet_on_actions.txt  (supports the 12-month peace clock)
 docs/eyalet_area_tag_map.csv
 localisation/ottoman_overseas_eyalet_l_english.yml
 localisation/ottoman_overseas_eyalet_l_simp_chinese.yml
@@ -41,7 +86,7 @@ The Simplified Chinese localisation is written as `l_simp_chinese` in UTF-8 with
 - Select Simplified Chinese in the launcher, or set `language="l_simp_chinese"` in `Documents/Paradox Interactive/Europa Universalis IV/settings.txt`.
 - Keep `localisation/ottoman_overseas_eyalet_l_simp_chinese.yml` unchanged; do not re-save it as ANSI/GBK and do not run it through legacy single-byte conversion tools.
 - The Chinese text uses only GB2312-encodable characters and avoids the `§` colour-code prefix in localisation values, so it renders correctly under the double-byte patch.
-- The decision wraps the large target-resolution trigger in `custom_trigger_tooltip`, so the tooltip does not expand into hundreds of Area branches; this avoids the known EU4DLL long-tooltip crash risk.
+- Both decisions wrap the large target-resolution triggers in `custom_trigger_tooltip`, so the tooltips do not expand into hundreds of Area branches; this avoids the known EU4DLL long-tooltip crash risk.
 - The English localisation remains available for users who do not run the double-byte patch.
 
 ## Regional strategy (section 3.5.1)
@@ -105,7 +150,7 @@ A tag is usable when it does not exist, or when it already exists as a ROOT Core
 
 A mapped Area whose target tag is blocked is skipped and does **not** fall through to the culture or Region fallbacks (T14). A section 3.5.3 / remaining-Area Region whose primary tag is blocked is skipped in the same way. The culture and Region levels apply only to Areas and Regions that have no table mapping at all.
 
-T1/T2 are implemented by requiring at least one non-home core province in `potential`, so the decision is hidden when only Anatolian or Balkan cores are owned. T4 remains visible but is rejected by the development cap in `allow` (development <= 100).
+The decision is always visible; T1/T2 are enforced by `allow`, so a country that owns only Anatolian or Balkan cores sees the decision but cannot click it. T4 is likewise rejected by the development cap in `allow` (development <= 100).
 
 ## Reference: Ri Bu Luo overseas vassals (section 3.4)
 
@@ -121,7 +166,7 @@ The zoning logic borrows from the "overseas vassal" model of the Ri Bu Luo (Ming
 - **Subject capital**: when the target tag is newly created, its capital is moved to the selected province with the vanilla `move_capital_effect` scripted effect after the cession; an existing ROOT Core Eyalet keeps its capital and only receives the province (section 3.5.5).
 - **Decision tooltip**: EU4 decision tooltips cannot enumerate province names dynamically. The decision description and the `oe_expand_core_eyalet_*_tt` keys describe the rule and the skip/no-target cases; the `oe_eyalet_target_<TAG>` keys provide the target names used by the tooltips.
 - **Whole-Area transfer**: `every_owned_province` is limited by `area = <area>` and by the home-Region exclusions, so the transfer cannot exceed one Area (C2) and a Balkan province in the same Area is never transferred (T5b).
-- **Peace clock**: `had_country_flag = { flag = oe_peace_since days = 360 }` implements the 12-month condition; the supporting on_actions file sets the flag on startup and on peace, and clears it on war declaration.
+- **Existing-subject only**: the second decision resolves the same Area/Region mapping but only matches targets that already exist as ROOT Core Eyalets (`oe_tag_existing_core_eyalet_<TAG>`); it never calls `create_subject`. A mapped Area whose target is not an established ROOT Core Eyalet is skipped (T14).
 - **Development cap**: `NOT = { development = 101 }` means development <= 100.
 - **Area keys**: rows follow the `_area` suffix convention of 1.37 `map/area.txt`. Alias rows (Papal/Lazio, Florence/Tuscany, Milan/Lombardy, Madura/Madu, the Arabia/Iberia/British Isles province-level names from the source table, and Prussia) are included where the requirements used province-level or older names; the game ignores a key that does not exist in its map.
 - **Tartary**: 1.37 has no `tartary` Region key; NOG is represented through `nogai_area` (central_asia) and KZN through `kazan_area` (russia).
@@ -137,8 +182,8 @@ The following Areas have no vanilla releasable TAG in the mapping and therefore 
 
 | Case | Scenario | Expected result |
 |---|---|---|
-| T1 | Only Anatolian core provinces | Decision is not visible (potential fails) |
-| T2 | Only Balkan core provinces | Decision is not visible (potential fails) |
+| T1 | Only Anatolian core provinces | Decision is visible but not clickable (allow fails) |
+| T2 | Only Balkan core provinces | Decision is visible but not clickable (allow fails) |
 | T3 | Mashriq core province, dev 80 | Clickable; released as SYR; ROOT core removed (C3) |
 | T4 | Persia core province, dev 120 | allow is false (development cap) |
 | T5 | Target Area has 2 more ROOT core provinces, all overseas | All 3 provinces transferred; no Area exceeded (C2) |
