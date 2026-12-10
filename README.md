@@ -15,15 +15,19 @@ EU4 1.37.x mod (requires Domination) that adds one capital-gated overseas govern
 
 ## Decision and trigger conditions
 
-The mod provides one player-only country decision per target TAG in `decisions/ottoman_overseas_eyalet_decisions.txt` (about 150 decisions, all always visible for TUR/RUM). The AI never takes them (`ai_will_do = { factor = 0 }`).
+The mod provides one player-only country decision per target TAG in `decisions/ottoman_overseas_eyalet_decisions.txt` (149 decisions, all using vanilla-releasable tags). The AI never takes them (`ai_will_do = { factor = 0 }`).
 
 ### Visibility (`potential`)
 
 - Country is TUR or RUM.
 - Domination is active.
 - The target TAG is usable.
-- The country owns the target TAG historical capital province, so the decision appears only after that regional capital has been taken. For the few TAGs without a vanilla history capital, any eligible owned province that resolves to the TAG is used instead. This keeps the decision list short instead of showing all 150 tags.
+- The country owns the target TAG historical capital province (all 149 targets have one), so the decision appears only after that regional capital has been taken. This keeps the decision list short instead of showing every tag.
 - Once the eyalet already exists, the decision stays available while the country owns eligible land that resolves to that TAG, so further provinces can be handed over.
+
+### Vanilla TAG corrections
+
+Several tags in the original mapping do not exist in vanilla EU4 1.37. The generator maps them to the vanilla releasable tag with the same role: JAU -> JNP, JUR -> MJZ, KIL -> ZAN, KZN -> KAZ, MDU -> MAD, MIL -> MLO, MOG -> MDI, MUI -> MCA, NEP -> NPL, TUP -> TPA, RUT -> POL. Kazakh uses KZH, Kazan uses KAZ, Mongolia uses KHA, Burma uses TAU, Zimbabwe uses GZI, Swahili uses ZAN, and Ming uses MNG.
 
 ### Clickable (`allow`)
 
@@ -33,7 +37,7 @@ The mod provides one player-only country decision per target TAG in `decisions/o
 
 - If the TAG does not exist, the decision fires `oe_eyalet.<id>` (create): one eligible province is chosen at random, every eligible province in its Area is handed to a newly created `core_eyalet`, ROOT cores are removed, the subject capital moves to the chosen province, and ROOT gains `ottoman_overseas_eyalet_administration` for 10 years.
 - If the TAG already exists as a Core Eyalet, the decision fires `oe_eyalet.<id+1>` (reorganise): every eligible province that resolves to that TAG is handed to the existing eyalet and ROOT loses its cores on them.
-- Whole-Area transfer uses `same_area`, so it never crosses an Area boundary and never includes Anatolia or the Balkans.
+- Whole-Area transfer uses `area = event_target:oe_target_province`, so it never crosses an Area boundary and never includes Anatolia or the Balkans.
 - Mapped Areas or table Regions whose target TAG is unusable are skipped and never fall through to culture or the Region chain (T14).
 
 ## Files
@@ -87,17 +91,17 @@ The Simplified Chinese localisation is written as `l_simp_chinese` in UTF-8 with
 | Germany | Area split | HAB / BAV / SAX / BRA / BOH / other Area vanilla core TAGs | See section 3.5.2-G; full table in the CSV |
 | France | Single TAG | FRA | Not split by Area |
 | Iberia | Area split | CAS / ARA / POR / GRA / NAV† | See section 3.5.2-H |
-| Italy | Area split | NAP / PAP / VEN / MIL / TUS / SAV / SIC | See section 3.5.2-I |
+| Italy | Area split | NAP / PAP / VEN / MLO / TUS / SAV / SIC | See section 3.5.2-I |
 | British Isles | Area split | ENG / SCO / IRE | See section 3.5.2-J |
 | Carpathia | Single TAG | HUN | Not split by Area |
-| Ruthenia | Single TAG | RUT | If RUT is not releasable, fall back to POL or RUS |
+| Ruthenia | Single TAG | POL | Ruthenia has no vanilla tag; released as POL, fallback RUS |
 | Horn of Africa | Area split | ADE / MAK | Red Sea African coast -> ADE; upper Nile -> MAK |
-| East Africa | Single TAG | SWA | If SWA is not releasable, use the Area vanilla core TAG |
+| East Africa | Single TAG | ZAN | Swahili -> ZAN |
 | West Africa / Niger / Sahel / Guinea | Area split | MAL / SON / HAU / BEN / other Area vanilla core TAGs | Full table in the CSV |
-| Central Africa / South Africa | Area split | KON / LUN / ZIM / other Area vanilla core TAGs | Full table in the CSV |
-| Central Asia | Area split | BUK / CHG / KAZ | Bukhara -> BUK; Chagatai -> CHG; Kazakh -> KAZ |
-| Tartary | Area split | NOG / KZN / other Area vanilla core TAGs | Nogai -> NOG; Kazan -> KZN |
-| Mongolia | Single TAG | MNG | Not split by Area |
+| Central Africa / South Africa | Area split | KON / LUN / GZI / other Area vanilla core TAGs | Full table in the CSV |
+| Central Asia | Area split | BUK / CHG / KZH | Bukhara -> BUK; Chagatai -> CHG; Kazakh -> KZH |
+| Tartary | Area split | NOG / KAZ / other Area vanilla core TAGs | Nogai -> NOG; Kazan -> KAZ |
+| Mongolia | Single TAG | KHA | Khalkha -> KHA |
 | Manchuria | Single TAG | MCH | If MCH cannot be formed, use the Area vanilla core TAG |
 | Siberia | Single TAG | SIB | If SIB is not releasable, use the Area vanilla core TAG |
 | India (all Regions) | Area / Region split | DLH / BNG / BAH / VIJ / GUJ / MLW† / other Area vanilla core TAGs | Full table in the CSV |
@@ -108,7 +112,7 @@ The Simplified Chinese localisation is written as `l_simp_chinese` in UTF-8 with
 | Malaya | Area split | MLC† / other Area vanilla core TAGs | Malacca -> MLC†; verify against the target version |
 | East Indies | Area split | MAJ / other Area vanilla core TAGs | Majapahit -> MAJ |
 | North America (all Regions) | Area split | IRO / CHE / CRE / AZT / MAY / other Area native TAGs | Full table in the CSV |
-| South America (all Regions) | Area split | INC / MUI / GUA† / other Area native TAGs | Full table in the CSV |
+| South America (all Regions) | Area split | INC / MCA / GUA† / other Area native TAGs | Full table in the CSV |
 | Oceania / Australia | Area split | the Area vanilla core TAG; otherwise fallback | Areas without a vanilla TAG use section 3.5.4 |
 
 Note: EU4 1.37 has no single `germany`, `west_africa`, `tartary`, `india` or `china` Region key. The mod uses the actual 1.37 Region keys (`north_germany` + `south_germany`, `british_isles` (displayed as Britain), `niger` + `guinea` + `sahel`, `central_asia` + `russia`, the five India Regions and the three China Regions). The CSV records the actual key in the `region` column and explains the normalisation in `notes`.
@@ -140,10 +144,10 @@ The zoning logic borrows from the "overseas vassal" model of the Ri Bu Luo (Ming
 
 ## Technical notes and version assumptions
 
-- **Subject creation**: the create event uses `create_subject = { subject = TAG subject_type = core_eyalet }` (EU4 1.35+ syntax). If a target version lacks this effect, the documented alternative is to release the tag and apply `change_subject_type = core_eyalet`; see R1. The subsequent `cede_province` step assigns the Area provinces.
-- **Subject capital**: when the target tag is newly created, its capital is moved to the selected province with the vanilla `move_capital_effect` scripted effect after the cession. The reorganise event never creates a subject and keeps the existing capital.
+- **Subject creation**: the create event uses `create_subject = { who = TAG subject_type = core_eyalet }` (the same form as vanilla Ottoman eyalet events), then applies the `eyalet_government` reform. `cede_province` assigns the Area provinces.
+- **Subject capital**: when the target tag is newly created, its capital is moved to the selected province with the vanilla `prev_move_capital_effect` scripted effect after the cession. The reorganise event never creates a subject and keeps the existing capital.
 - **Decision tooltip**: EU4 decision tooltips cannot enumerate province names dynamically. The per-TAG description (`oe_eyalet_decision_<TAG>_desc`) and the shared `oe_eyalet_eligible_province_tt` tooltip describe the rule.
-- **Whole-Area transfer**: `every_owned_province` is limited by `same_area = event_target:oe_target_province` and by the home-Region exclusions, so the transfer cannot exceed one Area (C2) and a Balkan province in the same Area is never transferred (T5b).
+- **Whole-Area transfer**: `every_owned_province` is limited by `area = event_target:oe_target_province` and by the home-Region exclusions, so the transfer cannot exceed one Area (C2) and a Balkan province in the same Area is never transferred (T5b).
 - **Existing Eyalet**: when the target TAG already exists as a Core Eyalet, the decision fires the reorganise event and never calls `create_subject`. A mapped Area whose target is not an established Core Eyalet is skipped (T14).
 - **Development cap**: `NOT = { development = 101 }` means development <= 100.
 - **Area keys**: rows follow the `_area` suffix convention of 1.37 `map/area.txt`. Alias rows (Papal/Lazio, Florence/Tuscany, Milan/Lombardy, Madura/Madu, the Arabia/Iberia/British Isles province-level names from the source table, and Prussia) are included where the requirements used province-level or older names; the game ignores a key that does not exist in its map.
@@ -160,8 +164,8 @@ The following Areas have no vanilla releasable TAG in the mapping and therefore 
 
 | Case | Scenario | Expected result |
 |---|---|---|
-| T1 | Only Anatolian core provinces | Decision is visible but not clickable (allow fails) |
-| T2 | Only Balkan core provinces | Decision is visible but not clickable (allow fails) |
+| T1 | Only Anatolian core provinces | Decision is hidden (capital gate fails and no eligible overseas province) |
+| T2 | Only Balkan core provinces | Decision is hidden (capital gate fails and no eligible overseas province) |
 | T3 | Mashriq core province, dev 80 | Clickable; released as SYR; ROOT core removed (C3) |
 | T4 | Persia core province, dev 120 | allow is false (development cap) |
 | T5 | Target Area has 2 more ROOT core provinces, all overseas | All 3 provinces transferred; no Area exceeded (C2) |

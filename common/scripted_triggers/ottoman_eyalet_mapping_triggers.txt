@@ -617,6 +617,19 @@ oe_tag_usable_GUJ = {
 	}
 }
 
+oe_tag_usable_GZI = {
+	# Usable when the tag does not exist, or already exists as a ROOT Core Eyalet.
+	# ROOT = { ... } keeps country_exists in country scope for all callers.
+	# Only TUR/RUM can own core eyalets, so the subject-type check is sufficient (section 3.5.5).
+	OR = {
+		ROOT = { NOT = { country_exists = GZI } }
+		AND = {
+			ROOT = { country_exists = GZI }
+			GZI = { is_subject_of_type = core_eyalet }
+		}
+	}
+}
+
 oe_tag_usable_HAB = {
 	# Usable when the tag does not exist, or already exists as a ROOT Core Eyalet.
 	# ROOT = { ... } keeps country_exists in country scope for all callers.
@@ -799,28 +812,15 @@ oe_tag_usable_JAP = {
 	}
 }
 
-oe_tag_usable_JAU = {
+oe_tag_usable_JNP = {
 	# Usable when the tag does not exist, or already exists as a ROOT Core Eyalet.
 	# ROOT = { ... } keeps country_exists in country scope for all callers.
 	# Only TUR/RUM can own core eyalets, so the subject-type check is sufficient (section 3.5.5).
 	OR = {
-		ROOT = { NOT = { country_exists = JAU } }
+		ROOT = { NOT = { country_exists = JNP } }
 		AND = {
-			ROOT = { country_exists = JAU }
-			JAU = { is_subject_of_type = core_eyalet }
-		}
-	}
-}
-
-oe_tag_usable_JUR = {
-	# Usable when the tag does not exist, or already exists as a ROOT Core Eyalet.
-	# ROOT = { ... } keeps country_exists in country scope for all callers.
-	# Only TUR/RUM can own core eyalets, so the subject-type check is sufficient (section 3.5.5).
-	OR = {
-		ROOT = { NOT = { country_exists = JUR } }
-		AND = {
-			ROOT = { country_exists = JUR }
-			JUR = { is_subject_of_type = core_eyalet }
+			ROOT = { country_exists = JNP }
+			JNP = { is_subject_of_type = core_eyalet }
 		}
 	}
 }
@@ -877,19 +877,6 @@ oe_tag_usable_KHO = {
 	}
 }
 
-oe_tag_usable_KIL = {
-	# Usable when the tag does not exist, or already exists as a ROOT Core Eyalet.
-	# ROOT = { ... } keeps country_exists in country scope for all callers.
-	# Only TUR/RUM can own core eyalets, so the subject-type check is sufficient (section 3.5.5).
-	OR = {
-		ROOT = { NOT = { country_exists = KIL } }
-		AND = {
-			ROOT = { country_exists = KIL }
-			KIL = { is_subject_of_type = core_eyalet }
-		}
-	}
-}
-
 oe_tag_usable_KOL = {
 	# Usable when the tag does not exist, or already exists as a ROOT Core Eyalet.
 	# ROOT = { ... } keeps country_exists in country scope for all callers.
@@ -942,15 +929,15 @@ oe_tag_usable_KSH = {
 	}
 }
 
-oe_tag_usable_KZN = {
+oe_tag_usable_KZH = {
 	# Usable when the tag does not exist, or already exists as a ROOT Core Eyalet.
 	# ROOT = { ... } keeps country_exists in country scope for all callers.
 	# Only TUR/RUM can own core eyalets, so the subject-type check is sufficient (section 3.5.5).
 	OR = {
-		ROOT = { NOT = { country_exists = KZN } }
+		ROOT = { NOT = { country_exists = KZH } }
 		AND = {
-			ROOT = { country_exists = KZN }
-			KZN = { is_subject_of_type = core_eyalet }
+			ROOT = { country_exists = KZH }
+			KZH = { is_subject_of_type = core_eyalet }
 		}
 	}
 }
@@ -1046,6 +1033,19 @@ oe_tag_usable_LUX = {
 	}
 }
 
+oe_tag_usable_MAD = {
+	# Usable when the tag does not exist, or already exists as a ROOT Core Eyalet.
+	# ROOT = { ... } keeps country_exists in country scope for all callers.
+	# Only TUR/RUM can own core eyalets, so the subject-type check is sufficient (section 3.5.5).
+	OR = {
+		ROOT = { NOT = { country_exists = MAD } }
+		AND = {
+			ROOT = { country_exists = MAD }
+			MAD = { is_subject_of_type = core_eyalet }
+		}
+	}
+}
+
 oe_tag_usable_MAG = {
 	# Usable when the tag does not exist, or already exists as a ROOT Core Eyalet.
 	# ROOT = { ... } keeps country_exists in country scope for all callers.
@@ -1124,6 +1124,19 @@ oe_tag_usable_MAY = {
 	}
 }
 
+oe_tag_usable_MCA = {
+	# Usable when the tag does not exist, or already exists as a ROOT Core Eyalet.
+	# ROOT = { ... } keeps country_exists in country scope for all callers.
+	# Only TUR/RUM can own core eyalets, so the subject-type check is sufficient (section 3.5.5).
+	OR = {
+		ROOT = { NOT = { country_exists = MCA } }
+		AND = {
+			ROOT = { country_exists = MCA }
+			MCA = { is_subject_of_type = core_eyalet }
+		}
+	}
+}
+
 oe_tag_usable_MCH = {
 	# Usable when the tag does not exist, or already exists as a ROOT Core Eyalet.
 	# ROOT = { ... } keeps country_exists in country scope for all callers.
@@ -1137,28 +1150,28 @@ oe_tag_usable_MCH = {
 	}
 }
 
-oe_tag_usable_MDU = {
+oe_tag_usable_MDI = {
 	# Usable when the tag does not exist, or already exists as a ROOT Core Eyalet.
 	# ROOT = { ... } keeps country_exists in country scope for all callers.
 	# Only TUR/RUM can own core eyalets, so the subject-type check is sufficient (section 3.5.5).
 	OR = {
-		ROOT = { NOT = { country_exists = MDU } }
+		ROOT = { NOT = { country_exists = MDI } }
 		AND = {
-			ROOT = { country_exists = MDU }
-			MDU = { is_subject_of_type = core_eyalet }
+			ROOT = { country_exists = MDI }
+			MDI = { is_subject_of_type = core_eyalet }
 		}
 	}
 }
 
-oe_tag_usable_MIL = {
+oe_tag_usable_MJZ = {
 	# Usable when the tag does not exist, or already exists as a ROOT Core Eyalet.
 	# ROOT = { ... } keeps country_exists in country scope for all callers.
 	# Only TUR/RUM can own core eyalets, so the subject-type check is sufficient (section 3.5.5).
 	OR = {
-		ROOT = { NOT = { country_exists = MIL } }
+		ROOT = { NOT = { country_exists = MJZ } }
 		AND = {
-			ROOT = { country_exists = MIL }
-			MIL = { is_subject_of_type = core_eyalet }
+			ROOT = { country_exists = MJZ }
+			MJZ = { is_subject_of_type = core_eyalet }
 		}
 	}
 }
@@ -1189,6 +1202,19 @@ oe_tag_usable_MLC = {
 	}
 }
 
+oe_tag_usable_MLO = {
+	# Usable when the tag does not exist, or already exists as a ROOT Core Eyalet.
+	# ROOT = { ... } keeps country_exists in country scope for all callers.
+	# Only TUR/RUM can own core eyalets, so the subject-type check is sufficient (section 3.5.5).
+	OR = {
+		ROOT = { NOT = { country_exists = MLO } }
+		AND = {
+			ROOT = { country_exists = MLO }
+			MLO = { is_subject_of_type = core_eyalet }
+		}
+	}
+}
+
 oe_tag_usable_MLW = {
 	# Usable when the tag does not exist, or already exists as a ROOT Core Eyalet.
 	# ROOT = { ... } keeps country_exists in country scope for all callers.
@@ -1215,19 +1241,6 @@ oe_tag_usable_MNG = {
 	}
 }
 
-oe_tag_usable_MOG = {
-	# Usable when the tag does not exist, or already exists as a ROOT Core Eyalet.
-	# ROOT = { ... } keeps country_exists in country scope for all callers.
-	# Only TUR/RUM can own core eyalets, so the subject-type check is sufficient (section 3.5.5).
-	OR = {
-		ROOT = { NOT = { country_exists = MOG } }
-		AND = {
-			ROOT = { country_exists = MOG }
-			MOG = { is_subject_of_type = core_eyalet }
-		}
-	}
-}
-
 oe_tag_usable_MOL = {
 	# Usable when the tag does not exist, or already exists as a ROOT Core Eyalet.
 	# ROOT = { ... } keeps country_exists in country scope for all callers.
@@ -1250,19 +1263,6 @@ oe_tag_usable_MOR = {
 		AND = {
 			ROOT = { country_exists = MOR }
 			MOR = { is_subject_of_type = core_eyalet }
-		}
-	}
-}
-
-oe_tag_usable_MUI = {
-	# Usable when the tag does not exist, or already exists as a ROOT Core Eyalet.
-	# ROOT = { ... } keeps country_exists in country scope for all callers.
-	# Only TUR/RUM can own core eyalets, so the subject-type check is sufficient (section 3.5.5).
-	OR = {
-		ROOT = { NOT = { country_exists = MUI } }
-		AND = {
-			ROOT = { country_exists = MUI }
-			MUI = { is_subject_of_type = core_eyalet }
 		}
 	}
 }
@@ -1306,19 +1306,6 @@ oe_tag_usable_NAV = {
 	}
 }
 
-oe_tag_usable_NEP = {
-	# Usable when the tag does not exist, or already exists as a ROOT Core Eyalet.
-	# ROOT = { ... } keeps country_exists in country scope for all callers.
-	# Only TUR/RUM can own core eyalets, so the subject-type check is sufficient (section 3.5.5).
-	OR = {
-		ROOT = { NOT = { country_exists = NEP } }
-		AND = {
-			ROOT = { country_exists = NEP }
-			NEP = { is_subject_of_type = core_eyalet }
-		}
-	}
-}
-
 oe_tag_usable_NOG = {
 	# Usable when the tag does not exist, or already exists as a ROOT Core Eyalet.
 	# ROOT = { ... } keeps country_exists in country scope for all callers.
@@ -1341,6 +1328,19 @@ oe_tag_usable_NOR = {
 		AND = {
 			ROOT = { country_exists = NOR }
 			NOR = { is_subject_of_type = core_eyalet }
+		}
+	}
+}
+
+oe_tag_usable_NPL = {
+	# Usable when the tag does not exist, or already exists as a ROOT Core Eyalet.
+	# ROOT = { ... } keeps country_exists in country scope for all callers.
+	# Only TUR/RUM can own core eyalets, so the subject-type check is sufficient (section 3.5.5).
+	OR = {
+		ROOT = { NOT = { country_exists = NPL } }
+		AND = {
+			ROOT = { country_exists = NPL }
+			NPL = { is_subject_of_type = core_eyalet }
 		}
 	}
 }
@@ -1471,19 +1471,6 @@ oe_tag_usable_RUS = {
 		AND = {
 			ROOT = { country_exists = RUS }
 			RUS = { is_subject_of_type = core_eyalet }
-		}
-	}
-}
-
-oe_tag_usable_RUT = {
-	# Usable when the tag does not exist, or already exists as a ROOT Core Eyalet.
-	# ROOT = { ... } keeps country_exists in country scope for all callers.
-	# Only TUR/RUM can own core eyalets, so the subject-type check is sufficient (section 3.5.5).
-	OR = {
-		ROOT = { NOT = { country_exists = RUT } }
-		AND = {
-			ROOT = { country_exists = RUT }
-			RUT = { is_subject_of_type = core_eyalet }
 		}
 	}
 }
@@ -1683,19 +1670,6 @@ oe_tag_usable_STY = {
 	}
 }
 
-oe_tag_usable_SWA = {
-	# Usable when the tag does not exist, or already exists as a ROOT Core Eyalet.
-	# ROOT = { ... } keeps country_exists in country scope for all callers.
-	# Only TUR/RUM can own core eyalets, so the subject-type check is sufficient (section 3.5.5).
-	OR = {
-		ROOT = { NOT = { country_exists = SWA } }
-		AND = {
-			ROOT = { country_exists = SWA }
-			SWA = { is_subject_of_type = core_eyalet }
-		}
-	}
-}
-
 oe_tag_usable_SWE = {
 	# Usable when the tag does not exist, or already exists as a ROOT Core Eyalet.
 	# ROOT = { ... } keeps country_exists in country scope for all callers.
@@ -1748,6 +1722,19 @@ oe_tag_usable_TAB = {
 	}
 }
 
+oe_tag_usable_TAU = {
+	# Usable when the tag does not exist, or already exists as a ROOT Core Eyalet.
+	# ROOT = { ... } keeps country_exists in country scope for all callers.
+	# Only TUR/RUM can own core eyalets, so the subject-type check is sufficient (section 3.5.5).
+	OR = {
+		ROOT = { NOT = { country_exists = TAU } }
+		AND = {
+			ROOT = { country_exists = TAU }
+			TAU = { is_subject_of_type = core_eyalet }
+		}
+	}
+}
+
 oe_tag_usable_TEU = {
 	# Usable when the tag does not exist, or already exists as a ROOT Core Eyalet.
 	# ROOT = { ... } keeps country_exists in country scope for all callers.
@@ -1787,6 +1774,19 @@ oe_tag_usable_TIB = {
 	}
 }
 
+oe_tag_usable_TPA = {
+	# Usable when the tag does not exist, or already exists as a ROOT Core Eyalet.
+	# ROOT = { ... } keeps country_exists in country scope for all callers.
+	# Only TUR/RUM can own core eyalets, so the subject-type check is sufficient (section 3.5.5).
+	OR = {
+		ROOT = { NOT = { country_exists = TPA } }
+		AND = {
+			ROOT = { country_exists = TPA }
+			TPA = { is_subject_of_type = core_eyalet }
+		}
+	}
+}
+
 oe_tag_usable_TRA = {
 	# Usable when the tag does not exist, or already exists as a ROOT Core Eyalet.
 	# ROOT = { ... } keeps country_exists in country scope for all callers.
@@ -1809,19 +1809,6 @@ oe_tag_usable_TUN = {
 		AND = {
 			ROOT = { country_exists = TUN }
 			TUN = { is_subject_of_type = core_eyalet }
-		}
-	}
-}
-
-oe_tag_usable_TUP = {
-	# Usable when the tag does not exist, or already exists as a ROOT Core Eyalet.
-	# ROOT = { ... } keeps country_exists in country scope for all callers.
-	# Only TUR/RUM can own core eyalets, so the subject-type check is sufficient (section 3.5.5).
-	OR = {
-		ROOT = { NOT = { country_exists = TUP } }
-		AND = {
-			ROOT = { country_exists = TUP }
-			TUP = { is_subject_of_type = core_eyalet }
 		}
 	}
 }
@@ -1956,15 +1943,15 @@ oe_tag_usable_YEM = {
 	}
 }
 
-oe_tag_usable_ZIM = {
+oe_tag_usable_ZAN = {
 	# Usable when the tag does not exist, or already exists as a ROOT Core Eyalet.
 	# ROOT = { ... } keeps country_exists in country scope for all callers.
 	# Only TUR/RUM can own core eyalets, so the subject-type check is sufficient (section 3.5.5).
 	OR = {
-		ROOT = { NOT = { country_exists = ZIM } }
+		ROOT = { NOT = { country_exists = ZAN } }
 		AND = {
-			ROOT = { country_exists = ZIM }
-			ZIM = { is_subject_of_type = core_eyalet }
+			ROOT = { country_exists = ZAN }
+			ZAN = { is_subject_of_type = core_eyalet }
 		}
 	}
 }
@@ -4386,7 +4373,6 @@ oe_province_region_table_tag = {
 		AND = {
 			region = ruthenia
 			OR = {
-				oe_tag_usable_RUT
 				oe_tag_usable_POL
 				oe_tag_usable_RUS
 			}
@@ -4408,11 +4394,11 @@ oe_province_region_table_tag = {
 		}
 		AND = {
 			region = east_africa
-			oe_tag_usable_SWA
+			oe_tag_usable_ZAN
 		}
 		AND = {
 			region = mongolia
-			oe_tag_usable_MNG
+			oe_tag_usable_KHA
 		}
 		AND = {
 			region = manchuria
@@ -4974,7 +4960,7 @@ oe_province_culture_target_tag = {
 			}
 		}
 		AND = {
-			oe_tag_usable_MIL
+			oe_tag_usable_MLO
 			OR = {
 				culture = lombard
 			}
@@ -5019,6 +5005,7 @@ oe_province_culture_target_tag = {
 			oe_tag_usable_POL
 			OR = {
 				culture = polish
+				culture = ruthenian
 			}
 		}
 		AND = {
@@ -5031,12 +5018,6 @@ oe_province_culture_target_tag = {
 			oe_tag_usable_RUS
 			OR = {
 				culture = russian
-			}
-		}
-		AND = {
-			oe_tag_usable_RUT
-			OR = {
-				culture = ruthenian
 			}
 		}
 		AND = {
@@ -5331,7 +5312,7 @@ oe_province_targets_AVA = {
 		NOT = { oe_province_culture_target_tag = yes }
 		region = burma
 		oe_tag_usable_AVA
-		NOT = { oe_tag_usable_BUR }
+		NOT = { oe_tag_usable_TAU }
 	}
 }
 
@@ -5557,12 +5538,12 @@ oe_province_targets_BNG = {
 		}
 		AND = {
 			area = bihar_area
-			NOT = { oe_tag_usable_JAU }
+			NOT = { oe_tag_usable_JNP }
 			oe_tag_usable_BNG
 		}
 		AND = {
 			area = mithila_area
-			NOT = { oe_tag_usable_JAU }
+			NOT = { oe_tag_usable_JNP }
 			oe_tag_usable_BNG
 		}
 		AND = {
@@ -5585,9 +5566,9 @@ oe_province_targets_BNG = {
 			region = hindustan
 			oe_tag_usable_BNG
 			NOT = { oe_tag_usable_DLH }
-			NOT = { oe_tag_usable_JAU }
+			NOT = { oe_tag_usable_JNP }
 			NOT = { oe_tag_usable_MLW }
-			NOT = { oe_tag_usable_NEP }
+			NOT = { oe_tag_usable_NPL }
 			NOT = { oe_tag_usable_KSH }
 		}
 	}
@@ -5696,48 +5677,7 @@ oe_province_targets_BUK = {
 
 oe_province_targets_BUR = {
 	# Burgundy (BUR)
-	OR = {
-		AND = {
-			area = central_burma_area
-			oe_tag_usable_BUR
-		}
-		AND = {
-			area = chindwin_area
-			oe_tag_usable_BUR
-		}
-		AND = {
-			area = kachin_area
-			oe_tag_usable_BUR
-		}
-		AND = {
-			area = karenni_area
-			oe_tag_usable_BUR
-		}
-		AND = {
-			area = lower_burma_area
-			oe_tag_usable_BUR
-		}
-		AND = {
-			area = rakhine_area
-			oe_tag_usable_BUR
-		}
-		AND = {
-			area = shan_hills_area
-			oe_tag_usable_BUR
-		}
-		AND = {
-			area = upper_burma_area
-			oe_tag_usable_BUR
-		}
-		AND = {
-			NOT = { oe_province_area_is_mapped = yes }
-			NOT = { oe_province_region_is_table = yes }
-			NOT = { oe_province_region_table_tag = yes }
-			NOT = { oe_province_culture_target_tag = yes }
-			region = burma
-			oe_tag_usable_BUR
-		}
-	}
+	always = no
 }
 
 oe_province_targets_CAS = {
@@ -5835,7 +5775,7 @@ oe_province_targets_CEY = {
 			region = coromandel
 			oe_tag_usable_CEY
 			NOT = { oe_tag_usable_VIJ }
-			NOT = { oe_tag_usable_MDU }
+			NOT = { oe_tag_usable_MAD }
 		}
 	}
 }
@@ -6418,6 +6358,40 @@ oe_province_targets_GUJ = {
 	}
 }
 
+oe_province_targets_GZI = {
+	# Zimbabwe (GZI)
+	OR = {
+		AND = {
+			area = cape_area
+			oe_tag_usable_GZI
+		}
+		AND = {
+			area = natal_area
+			oe_tag_usable_GZI
+		}
+		AND = {
+			area = sofala_area
+			oe_tag_usable_GZI
+		}
+		AND = {
+			area = transvaal_area
+			oe_tag_usable_GZI
+		}
+		AND = {
+			area = zimbabwe_area
+			oe_tag_usable_GZI
+		}
+		AND = {
+			NOT = { oe_province_area_is_mapped = yes }
+			NOT = { oe_province_region_is_table = yes }
+			NOT = { oe_province_region_table_tag = yes }
+			NOT = { oe_province_culture_target_tag = yes }
+			region = south_africa
+			oe_tag_usable_GZI
+		}
+	}
+}
+
 oe_province_targets_HAB = {
 	# Austria (HAB)
 	OR = {
@@ -6864,24 +6838,24 @@ oe_province_targets_JAP = {
 	}
 }
 
-oe_province_targets_JAU = {
-	# Jaunpur (JAU)
+oe_province_targets_JNP = {
+	# Jaunpur (JNP)
 	OR = {
 		AND = {
 			area = bihar_area
-			oe_tag_usable_JAU
+			oe_tag_usable_JNP
 		}
 		AND = {
 			area = mithila_area
-			oe_tag_usable_JAU
+			oe_tag_usable_JNP
 		}
 		AND = {
 			area = oudh_area
-			oe_tag_usable_JAU
+			oe_tag_usable_JNP
 		}
 		AND = {
 			area = purvanchal_area
-			oe_tag_usable_JAU
+			oe_tag_usable_JNP
 		}
 		AND = {
 			NOT = { oe_province_area_is_mapped = yes }
@@ -6889,56 +6863,27 @@ oe_province_targets_JAU = {
 			NOT = { oe_province_region_table_tag = yes }
 			NOT = { oe_province_culture_target_tag = yes }
 			region = hindustan
-			oe_tag_usable_JAU
+			oe_tag_usable_JNP
 			NOT = { oe_tag_usable_DLH }
 		}
 	}
 }
 
-oe_province_targets_JUR = {
-	# Jianzhou (JUR)
-	always = no
-}
-
 oe_province_targets_KAZ = {
-	# Kazakh (KAZ)
-	OR = {
-		AND = {
-			area = balchash_area
-			oe_tag_usable_KAZ
-		}
-		AND = {
-			area = kazakhstan_area
-			oe_tag_usable_KAZ
-		}
-		AND = {
-			area = khiva_area
-			oe_tag_usable_KAZ
-		}
-		AND = {
-			area = lower_yik_area
-			oe_tag_usable_KAZ
-		}
-		AND = {
-			area = syr_darya_area
-			oe_tag_usable_KAZ
-		}
-		AND = {
-			NOT = { oe_province_area_is_mapped = yes }
-			NOT = { oe_province_region_is_table = yes }
-			NOT = { oe_province_region_table_tag = yes }
-			NOT = { oe_province_culture_target_tag = yes }
-			region = central_asia
-			oe_tag_usable_KAZ
-			NOT = { oe_tag_usable_BUK }
-			NOT = { oe_tag_usable_CHG }
-		}
+	# Kazan (KAZ)
+	AND = {
+		area = kazan_area
+		oe_tag_usable_KAZ
 	}
 }
 
 oe_province_targets_KHA = {
 	# Khalkha (KHA)
-	always = no
+	AND = {
+		NOT = { oe_province_area_is_mapped = yes }
+		region = mongolia
+		oe_tag_usable_KHA
+	}
 }
 
 oe_province_targets_KHM = {
@@ -6989,11 +6934,6 @@ oe_province_targets_KHO = {
 			}
 		}
 	}
-}
-
-oe_province_targets_KIL = {
-	# Kilwa (KIL)
-	always = no
 }
 
 oe_province_targets_KOL = {
@@ -7103,18 +7043,46 @@ oe_province_targets_KSH = {
 			region = hindustan
 			oe_tag_usable_KSH
 			NOT = { oe_tag_usable_DLH }
-			NOT = { oe_tag_usable_JAU }
+			NOT = { oe_tag_usable_JNP }
 			NOT = { oe_tag_usable_MLW }
-			NOT = { oe_tag_usable_NEP }
+			NOT = { oe_tag_usable_NPL }
 		}
 	}
 }
 
-oe_province_targets_KZN = {
-	# Kazan (KZN)
-	AND = {
-		area = kazan_area
-		oe_tag_usable_KZN
+oe_province_targets_KZH = {
+	# Kazakh (KZH)
+	OR = {
+		AND = {
+			area = balchash_area
+			oe_tag_usable_KZH
+		}
+		AND = {
+			area = kazakhstan_area
+			oe_tag_usable_KZH
+		}
+		AND = {
+			area = khiva_area
+			oe_tag_usable_KZH
+		}
+		AND = {
+			area = lower_yik_area
+			oe_tag_usable_KZH
+		}
+		AND = {
+			area = syr_darya_area
+			oe_tag_usable_KZH
+		}
+		AND = {
+			NOT = { oe_province_area_is_mapped = yes }
+			NOT = { oe_province_region_is_table = yes }
+			NOT = { oe_province_region_table_tag = yes }
+			NOT = { oe_province_culture_target_tag = yes }
+			region = central_asia
+			oe_tag_usable_KZH
+			NOT = { oe_tag_usable_BUK }
+			NOT = { oe_tag_usable_CHG }
+		}
 	}
 }
 
@@ -7253,6 +7221,29 @@ oe_province_targets_LUX = {
 			NOT = { oe_tag_usable_FRI }
 			NOT = { oe_tag_usable_GEL }
 			NOT = { oe_tag_usable_UTR }
+		}
+	}
+}
+
+oe_province_targets_MAD = {
+	# Madurai (MAD)
+	OR = {
+		AND = {
+			area = madu_area
+			oe_tag_usable_MAD
+		}
+		AND = {
+			area = madura_area
+			oe_tag_usable_MAD
+		}
+		AND = {
+			NOT = { oe_province_area_is_mapped = yes }
+			NOT = { oe_province_region_is_table = yes }
+			NOT = { oe_province_region_table_tag = yes }
+			NOT = { oe_province_culture_target_tag = yes }
+			region = coromandel
+			oe_tag_usable_MAD
+			NOT = { oe_tag_usable_VIJ }
 		}
 	}
 }
@@ -7495,6 +7486,32 @@ oe_province_targets_MAY = {
 	}
 }
 
+oe_province_targets_MCA = {
+	# Muisca (MCA)
+	OR = {
+		AND = {
+			area = bogota_area
+			oe_tag_usable_MCA
+		}
+		AND = {
+			area = muisca_area
+			oe_tag_usable_MCA
+		}
+		AND = {
+			area = popayan_area
+			oe_tag_usable_MCA
+		}
+		AND = {
+			NOT = { oe_province_area_is_mapped = yes }
+			NOT = { oe_province_region_is_table = yes }
+			NOT = { oe_province_region_table_tag = yes }
+			NOT = { oe_province_culture_target_tag = yes }
+			region = colombia
+			oe_tag_usable_MCA
+		}
+	}
+}
+
 oe_province_targets_MCH = {
 	# Manchuria (MCH)
 	AND = {
@@ -7504,61 +7521,14 @@ oe_province_targets_MCH = {
 	}
 }
 
-oe_province_targets_MDU = {
-	# Madurai (MDU)
-	OR = {
-		AND = {
-			area = madu_area
-			oe_tag_usable_MDU
-		}
-		AND = {
-			area = madura_area
-			oe_tag_usable_MDU
-		}
-		AND = {
-			NOT = { oe_province_area_is_mapped = yes }
-			NOT = { oe_province_region_is_table = yes }
-			NOT = { oe_province_region_table_tag = yes }
-			NOT = { oe_province_culture_target_tag = yes }
-			region = coromandel
-			oe_tag_usable_MDU
-			NOT = { oe_tag_usable_VIJ }
-		}
-	}
+oe_province_targets_MDI = {
+	# Mogadishu (MDI)
+	always = no
 }
 
-oe_province_targets_MIL = {
-	# Milan (MIL)
-	OR = {
-		AND = {
-			area = lombardy_area
-			oe_tag_usable_MIL
-		}
-		AND = {
-			area = milan_area
-			oe_tag_usable_MIL
-		}
-		AND = {
-			NOT = { oe_province_area_is_mapped = yes }
-			NOT = { oe_province_region_is_table = yes }
-			NOT = { oe_province_region_table_tag = yes }
-			oe_tag_usable_MIL
-			OR = {
-				culture = lombard
-			}
-		}
-		AND = {
-			NOT = { oe_province_area_is_mapped = yes }
-			NOT = { oe_province_region_is_table = yes }
-			NOT = { oe_province_region_table_tag = yes }
-			NOT = { oe_province_culture_target_tag = yes }
-			region = italy
-			oe_tag_usable_MIL
-			NOT = { oe_tag_usable_NAP }
-			NOT = { oe_tag_usable_PAP }
-			NOT = { oe_tag_usable_VEN }
-		}
-	}
+oe_province_targets_MJZ = {
+	# Jianzhou (MJZ)
+	always = no
 }
 
 oe_province_targets_MKL = {
@@ -7632,6 +7602,40 @@ oe_province_targets_MLC = {
 	}
 }
 
+oe_province_targets_MLO = {
+	# Milan (MLO)
+	OR = {
+		AND = {
+			area = lombardy_area
+			oe_tag_usable_MLO
+		}
+		AND = {
+			area = milan_area
+			oe_tag_usable_MLO
+		}
+		AND = {
+			NOT = { oe_province_area_is_mapped = yes }
+			NOT = { oe_province_region_is_table = yes }
+			NOT = { oe_province_region_table_tag = yes }
+			oe_tag_usable_MLO
+			OR = {
+				culture = lombard
+			}
+		}
+		AND = {
+			NOT = { oe_province_area_is_mapped = yes }
+			NOT = { oe_province_region_is_table = yes }
+			NOT = { oe_province_region_table_tag = yes }
+			NOT = { oe_province_culture_target_tag = yes }
+			region = italy
+			oe_tag_usable_MLO
+			NOT = { oe_tag_usable_NAP }
+			NOT = { oe_tag_usable_PAP }
+			NOT = { oe_tag_usable_VEN }
+		}
+	}
+}
+
 oe_province_targets_MLW = {
 	# Malwa (MLW)
 	OR = {
@@ -7667,7 +7671,7 @@ oe_province_targets_MLW = {
 			region = hindustan
 			oe_tag_usable_MLW
 			NOT = { oe_tag_usable_DLH }
-			NOT = { oe_tag_usable_JAU }
+			NOT = { oe_tag_usable_JNP }
 		}
 		AND = {
 			NOT = { oe_province_area_is_mapped = yes }
@@ -7682,7 +7686,7 @@ oe_province_targets_MLW = {
 }
 
 oe_province_targets_MNG = {
-	# Mongolia (MNG)
+	# Ming (MNG)
 	OR = {
 		AND = {
 			area = hebei_area
@@ -7746,11 +7750,6 @@ oe_province_targets_MNG = {
 		}
 		AND = {
 			NOT = { oe_province_area_is_mapped = yes }
-			region = mongolia
-			oe_tag_usable_MNG
-		}
-		AND = {
-			NOT = { oe_province_area_is_mapped = yes }
 			NOT = { oe_province_region_is_table = yes }
 			NOT = { oe_province_region_table_tag = yes }
 			NOT = { oe_province_culture_target_tag = yes }
@@ -7774,11 +7773,6 @@ oe_province_targets_MNG = {
 			oe_tag_usable_MNG
 		}
 	}
-}
-
-oe_province_targets_MOG = {
-	# Mogadishu (MOG)
-	always = no
 }
 
 oe_province_targets_MOL = {
@@ -7831,32 +7825,6 @@ oe_province_targets_MOR = {
 			oe_tag_usable_MOR
 			NOT = { oe_tag_usable_TUN }
 			NOT = { oe_tag_usable_ALG }
-		}
-	}
-}
-
-oe_province_targets_MUI = {
-	# Muisca (MUI)
-	OR = {
-		AND = {
-			area = bogota_area
-			oe_tag_usable_MUI
-		}
-		AND = {
-			area = muisca_area
-			oe_tag_usable_MUI
-		}
-		AND = {
-			area = popayan_area
-			oe_tag_usable_MUI
-		}
-		AND = {
-			NOT = { oe_province_area_is_mapped = yes }
-			NOT = { oe_province_region_is_table = yes }
-			NOT = { oe_province_region_table_tag = yes }
-			NOT = { oe_province_culture_target_tag = yes }
-			region = colombia
-			oe_tag_usable_MUI
 		}
 	}
 }
@@ -7985,31 +7953,6 @@ oe_province_targets_NAV = {
 	}
 }
 
-oe_province_targets_NEP = {
-	# Nepal (NEP)
-	OR = {
-		AND = {
-			area = himalayan_hills_area
-			oe_tag_usable_NEP
-		}
-		AND = {
-			area = nepal_area
-			oe_tag_usable_NEP
-		}
-		AND = {
-			NOT = { oe_province_area_is_mapped = yes }
-			NOT = { oe_province_region_is_table = yes }
-			NOT = { oe_province_region_table_tag = yes }
-			NOT = { oe_province_culture_target_tag = yes }
-			region = hindustan
-			oe_tag_usable_NEP
-			NOT = { oe_tag_usable_DLH }
-			NOT = { oe_tag_usable_JAU }
-			NOT = { oe_tag_usable_MLW }
-		}
-	}
-}
-
 oe_province_targets_NOG = {
 	# Nogai (NOG)
 	OR = {
@@ -8026,7 +7969,7 @@ oe_province_targets_NOG = {
 			oe_tag_usable_NOG
 			NOT = { oe_tag_usable_BUK }
 			NOT = { oe_tag_usable_CHG }
-			NOT = { oe_tag_usable_KAZ }
+			NOT = { oe_tag_usable_KZH }
 		}
 	}
 }
@@ -8068,6 +8011,31 @@ oe_province_targets_NOR = {
 			oe_tag_usable_NOR
 			NOT = { oe_tag_usable_SWE }
 			NOT = { oe_tag_usable_DAN }
+		}
+	}
+}
+
+oe_province_targets_NPL = {
+	# Nepal (NPL)
+	OR = {
+		AND = {
+			area = himalayan_hills_area
+			oe_tag_usable_NPL
+		}
+		AND = {
+			area = nepal_area
+			oe_tag_usable_NPL
+		}
+		AND = {
+			NOT = { oe_province_area_is_mapped = yes }
+			NOT = { oe_province_region_is_table = yes }
+			NOT = { oe_province_region_table_tag = yes }
+			NOT = { oe_province_culture_target_tag = yes }
+			region = hindustan
+			oe_tag_usable_NPL
+			NOT = { oe_tag_usable_DLH }
+			NOT = { oe_tag_usable_JNP }
+			NOT = { oe_tag_usable_MLW }
 		}
 	}
 }
@@ -8211,7 +8179,6 @@ oe_province_targets_POL = {
 			NOT = { oe_province_area_is_mapped = yes }
 			region = ruthenia
 			oe_tag_usable_POL
-			NOT = { oe_tag_usable_RUT }
 		}
 		AND = {
 			NOT = { oe_province_area_is_mapped = yes }
@@ -8220,6 +8187,7 @@ oe_province_targets_POL = {
 			oe_tag_usable_POL
 			OR = {
 				culture = polish
+				culture = ruthenian
 			}
 		}
 	}
@@ -8310,7 +8278,7 @@ oe_province_targets_RUS = {
 	OR = {
 		AND = {
 			area = kazan_area
-			NOT = { oe_tag_usable_KZN }
+			NOT = { oe_tag_usable_KAZ }
 			oe_tag_usable_RUS
 		}
 		AND = {
@@ -8322,7 +8290,6 @@ oe_province_targets_RUS = {
 			NOT = { oe_province_area_is_mapped = yes }
 			region = ruthenia
 			oe_tag_usable_RUS
-			NOT = { oe_tag_usable_RUT }
 			NOT = { oe_tag_usable_POL }
 		}
 		AND = {
@@ -8332,26 +8299,6 @@ oe_province_targets_RUS = {
 			oe_tag_usable_RUS
 			OR = {
 				culture = russian
-			}
-		}
-	}
-}
-
-oe_province_targets_RUT = {
-	# Ruthenia (RUT)
-	OR = {
-		AND = {
-			NOT = { oe_province_area_is_mapped = yes }
-			region = ruthenia
-			oe_tag_usable_RUT
-		}
-		AND = {
-			NOT = { oe_province_area_is_mapped = yes }
-			NOT = { oe_province_region_is_table = yes }
-			NOT = { oe_province_region_table_tag = yes }
-			oe_tag_usable_RUT
-			OR = {
-				culture = ruthenian
 			}
 		}
 	}
@@ -8405,7 +8352,7 @@ oe_province_targets_SAV = {
 			NOT = { oe_tag_usable_NAP }
 			NOT = { oe_tag_usable_PAP }
 			NOT = { oe_tag_usable_VEN }
-			NOT = { oe_tag_usable_MIL }
+			NOT = { oe_tag_usable_MLO }
 			NOT = { oe_tag_usable_TUS }
 		}
 	}
@@ -8559,7 +8506,7 @@ oe_province_targets_SIC = {
 			NOT = { oe_tag_usable_NAP }
 			NOT = { oe_tag_usable_PAP }
 			NOT = { oe_tag_usable_VEN }
-			NOT = { oe_tag_usable_MIL }
+			NOT = { oe_tag_usable_MLO }
 			NOT = { oe_tag_usable_TUS }
 			NOT = { oe_tag_usable_SAV }
 		}
@@ -8719,15 +8666,6 @@ oe_province_targets_STY = {
 	}
 }
 
-oe_province_targets_SWA = {
-	# Swahili (SWA)
-	AND = {
-		NOT = { oe_province_area_is_mapped = yes }
-		region = east_africa
-		oe_tag_usable_SWA
-	}
-}
-
 oe_province_targets_SWE = {
 	# Sweden (SWE)
 	OR = {
@@ -8845,6 +8783,52 @@ oe_province_targets_TAB = {
 	always = no
 }
 
+oe_province_targets_TAU = {
+	# Burma (TAU)
+	OR = {
+		AND = {
+			area = central_burma_area
+			oe_tag_usable_TAU
+		}
+		AND = {
+			area = chindwin_area
+			oe_tag_usable_TAU
+		}
+		AND = {
+			area = kachin_area
+			oe_tag_usable_TAU
+		}
+		AND = {
+			area = karenni_area
+			oe_tag_usable_TAU
+		}
+		AND = {
+			area = lower_burma_area
+			oe_tag_usable_TAU
+		}
+		AND = {
+			area = rakhine_area
+			oe_tag_usable_TAU
+		}
+		AND = {
+			area = shan_hills_area
+			oe_tag_usable_TAU
+		}
+		AND = {
+			area = upper_burma_area
+			oe_tag_usable_TAU
+		}
+		AND = {
+			NOT = { oe_province_area_is_mapped = yes }
+			NOT = { oe_province_region_is_table = yes }
+			NOT = { oe_province_region_table_tag = yes }
+			NOT = { oe_province_culture_target_tag = yes }
+			region = burma
+			oe_tag_usable_TAU
+		}
+	}
+}
+
 oe_province_targets_TEU = {
 	# Teutonic Order (TEU)
 	OR = {
@@ -8899,6 +8883,18 @@ oe_province_targets_TIB = {
 	}
 }
 
+oe_province_targets_TPA = {
+	# Tupi (TPA)
+	AND = {
+		NOT = { oe_province_area_is_mapped = yes }
+		NOT = { oe_province_region_is_table = yes }
+		NOT = { oe_province_region_table_tag = yes }
+		NOT = { oe_province_culture_target_tag = yes }
+		region = brazil
+		oe_tag_usable_TPA
+	}
+}
+
 oe_province_targets_TRA = {
 	# Transylvania (TRA)
 	always = no
@@ -8944,18 +8940,6 @@ oe_province_targets_TUN = {
 	}
 }
 
-oe_province_targets_TUP = {
-	# Tupi (TUP)
-	AND = {
-		NOT = { oe_province_area_is_mapped = yes }
-		NOT = { oe_province_region_is_table = yes }
-		NOT = { oe_province_region_table_tag = yes }
-		NOT = { oe_province_culture_target_tag = yes }
-		region = brazil
-		oe_tag_usable_TUP
-	}
-}
-
 oe_province_targets_TUS = {
 	# Tuscany (TUS)
 	OR = {
@@ -8986,7 +8970,7 @@ oe_province_targets_TUS = {
 			NOT = { oe_tag_usable_NAP }
 			NOT = { oe_tag_usable_PAP }
 			NOT = { oe_tag_usable_VEN }
-			NOT = { oe_tag_usable_MIL }
+			NOT = { oe_tag_usable_MLO }
 		}
 	}
 }
@@ -9079,12 +9063,12 @@ oe_province_targets_VIJ = {
 		}
 		AND = {
 			area = madu_area
-			NOT = { oe_tag_usable_MDU }
+			NOT = { oe_tag_usable_MAD }
 			oe_tag_usable_VIJ
 		}
 		AND = {
 			area = madura_area
-			NOT = { oe_tag_usable_MDU }
+			NOT = { oe_tag_usable_MAD }
 			oe_tag_usable_VIJ
 		}
 		AND = {
@@ -9220,36 +9204,11 @@ oe_province_targets_YEM = {
 	}
 }
 
-oe_province_targets_ZIM = {
-	# Zimbabwe (ZIM)
-	OR = {
-		AND = {
-			area = cape_area
-			oe_tag_usable_ZIM
-		}
-		AND = {
-			area = natal_area
-			oe_tag_usable_ZIM
-		}
-		AND = {
-			area = sofala_area
-			oe_tag_usable_ZIM
-		}
-		AND = {
-			area = transvaal_area
-			oe_tag_usable_ZIM
-		}
-		AND = {
-			area = zimbabwe_area
-			oe_tag_usable_ZIM
-		}
-		AND = {
-			NOT = { oe_province_area_is_mapped = yes }
-			NOT = { oe_province_region_is_table = yes }
-			NOT = { oe_province_region_table_tag = yes }
-			NOT = { oe_province_culture_target_tag = yes }
-			region = south_africa
-			oe_tag_usable_ZIM
-		}
+oe_province_targets_ZAN = {
+	# Swahili (ZAN)
+	AND = {
+		NOT = { oe_province_area_is_mapped = yes }
+		region = east_africa
+		oe_tag_usable_ZAN
 	}
 }

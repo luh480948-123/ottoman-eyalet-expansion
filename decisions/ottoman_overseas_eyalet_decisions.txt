@@ -1,5 +1,5 @@
 # Ottoman Eyalet Expansion - decisions
-# One always-visible decision per target TAG. The AI never takes them.
+# One capital-gated decision per target TAG. The AI never takes them.
 
 country_decisions = {
 	# Aden (ADE): create the eyalet or reorganise it.
@@ -2348,6 +2348,57 @@ country_decisions = {
 		}
 	}
 
+	# Zimbabwe (GZI): create the eyalet or reorganise it.
+	oe_eyalet_decision_GZI = {
+		potential = {
+			OR = {
+				tag = TUR
+				tag = RUM
+			}
+			has_dlc = "Domination"
+			oe_tag_usable_GZI = yes
+			# Show only after the eyalet capital has been taken; once the
+			# eyalet exists, show when there is more eligible land to hand over.
+			OR = {
+				owns = 1184
+				AND = {
+					country_exists = GZI
+					GZI = { is_subject_of_type = core_eyalet }
+					any_owned_province = {
+						oe_eyalet_eligible_province = yes
+						oe_province_targets_GZI = yes
+					}
+				}
+			}
+		}
+		allow = {
+			oe_tag_usable_GZI = yes
+			any_owned_province = {
+				oe_eyalet_eligible_province = yes
+				custom_trigger_tooltip = {
+					tooltip = oe_eyalet_eligible_province_tt
+					oe_province_targets_GZI = yes
+				}
+			}
+		}
+		effect = {
+			if = {
+				limit = { NOT = { country_exists = GZI } }
+				country_event = { id = oe_eyalet.1092 }
+			}
+			else_if = {
+				limit = {
+					country_exists = GZI
+					GZI = { is_subject_of_type = core_eyalet }
+				}
+				country_event = { id = oe_eyalet.1093 }
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
 	# Austria (HAB): create the eyalet or reorganise it.
 	oe_eyalet_decision_HAB = {
 		potential = {
@@ -2384,14 +2435,14 @@ country_decisions = {
 		effect = {
 			if = {
 				limit = { NOT = { country_exists = HAB } }
-				country_event = { id = oe_eyalet.1092 }
+				country_event = { id = oe_eyalet.1094 }
 			}
 			else_if = {
 				limit = {
 					country_exists = HAB
 					HAB = { is_subject_of_type = core_eyalet }
 				}
-				country_event = { id = oe_eyalet.1093 }
+				country_event = { id = oe_eyalet.1095 }
 			}
 		}
 		ai_will_do = {
@@ -2435,14 +2486,14 @@ country_decisions = {
 		effect = {
 			if = {
 				limit = { NOT = { country_exists = HAN } }
-				country_event = { id = oe_eyalet.1094 }
+				country_event = { id = oe_eyalet.1096 }
 			}
 			else_if = {
 				limit = {
 					country_exists = HAN
 					HAN = { is_subject_of_type = core_eyalet }
 				}
-				country_event = { id = oe_eyalet.1095 }
+				country_event = { id = oe_eyalet.1097 }
 			}
 		}
 		ai_will_do = {
@@ -2486,14 +2537,14 @@ country_decisions = {
 		effect = {
 			if = {
 				limit = { NOT = { country_exists = HAU } }
-				country_event = { id = oe_eyalet.1096 }
+				country_event = { id = oe_eyalet.1098 }
 			}
 			else_if = {
 				limit = {
 					country_exists = HAU
 					HAU = { is_subject_of_type = core_eyalet }
 				}
-				country_event = { id = oe_eyalet.1097 }
+				country_event = { id = oe_eyalet.1099 }
 			}
 		}
 		ai_will_do = {
@@ -2537,14 +2588,14 @@ country_decisions = {
 		effect = {
 			if = {
 				limit = { NOT = { country_exists = HED } }
-				country_event = { id = oe_eyalet.1098 }
+				country_event = { id = oe_eyalet.1100 }
 			}
 			else_if = {
 				limit = {
 					country_exists = HED
 					HED = { is_subject_of_type = core_eyalet }
 				}
-				country_event = { id = oe_eyalet.1099 }
+				country_event = { id = oe_eyalet.1101 }
 			}
 		}
 		ai_will_do = {
@@ -2588,14 +2639,14 @@ country_decisions = {
 		effect = {
 			if = {
 				limit = { NOT = { country_exists = HES } }
-				country_event = { id = oe_eyalet.1100 }
+				country_event = { id = oe_eyalet.1102 }
 			}
 			else_if = {
 				limit = {
 					country_exists = HES
 					HES = { is_subject_of_type = core_eyalet }
 				}
-				country_event = { id = oe_eyalet.1101 }
+				country_event = { id = oe_eyalet.1103 }
 			}
 		}
 		ai_will_do = {
@@ -2639,14 +2690,14 @@ country_decisions = {
 		effect = {
 			if = {
 				limit = { NOT = { country_exists = HOL } }
-				country_event = { id = oe_eyalet.1102 }
+				country_event = { id = oe_eyalet.1104 }
 			}
 			else_if = {
 				limit = {
 					country_exists = HOL
 					HOL = { is_subject_of_type = core_eyalet }
 				}
-				country_event = { id = oe_eyalet.1103 }
+				country_event = { id = oe_eyalet.1105 }
 			}
 		}
 		ai_will_do = {
@@ -2690,14 +2741,14 @@ country_decisions = {
 		effect = {
 			if = {
 				limit = { NOT = { country_exists = HUN } }
-				country_event = { id = oe_eyalet.1104 }
+				country_event = { id = oe_eyalet.1106 }
 			}
 			else_if = {
 				limit = {
 					country_exists = HUN
 					HUN = { is_subject_of_type = core_eyalet }
 				}
-				country_event = { id = oe_eyalet.1105 }
+				country_event = { id = oe_eyalet.1107 }
 			}
 		}
 		ai_will_do = {
@@ -2741,14 +2792,14 @@ country_decisions = {
 		effect = {
 			if = {
 				limit = { NOT = { country_exists = HUR } }
-				country_event = { id = oe_eyalet.1106 }
+				country_event = { id = oe_eyalet.1108 }
 			}
 			else_if = {
 				limit = {
 					country_exists = HUR
 					HUR = { is_subject_of_type = core_eyalet }
 				}
-				country_event = { id = oe_eyalet.1107 }
+				country_event = { id = oe_eyalet.1109 }
 			}
 		}
 		ai_will_do = {
@@ -2792,14 +2843,14 @@ country_decisions = {
 		effect = {
 			if = {
 				limit = { NOT = { country_exists = ILL } }
-				country_event = { id = oe_eyalet.1108 }
+				country_event = { id = oe_eyalet.1110 }
 			}
 			else_if = {
 				limit = {
 					country_exists = ILL
 					ILL = { is_subject_of_type = core_eyalet }
 				}
-				country_event = { id = oe_eyalet.1109 }
+				country_event = { id = oe_eyalet.1111 }
 			}
 		}
 		ai_will_do = {
@@ -2843,14 +2894,14 @@ country_decisions = {
 		effect = {
 			if = {
 				limit = { NOT = { country_exists = INC } }
-				country_event = { id = oe_eyalet.1110 }
+				country_event = { id = oe_eyalet.1112 }
 			}
 			else_if = {
 				limit = {
 					country_exists = INC
 					INC = { is_subject_of_type = core_eyalet }
 				}
-				country_event = { id = oe_eyalet.1111 }
+				country_event = { id = oe_eyalet.1113 }
 			}
 		}
 		ai_will_do = {
@@ -2894,14 +2945,14 @@ country_decisions = {
 		effect = {
 			if = {
 				limit = { NOT = { country_exists = IRE } }
-				country_event = { id = oe_eyalet.1112 }
+				country_event = { id = oe_eyalet.1114 }
 			}
 			else_if = {
 				limit = {
 					country_exists = IRE
 					IRE = { is_subject_of_type = core_eyalet }
 				}
-				country_event = { id = oe_eyalet.1113 }
+				country_event = { id = oe_eyalet.1115 }
 			}
 		}
 		ai_will_do = {
@@ -2945,14 +2996,14 @@ country_decisions = {
 		effect = {
 			if = {
 				limit = { NOT = { country_exists = IRO } }
-				country_event = { id = oe_eyalet.1114 }
+				country_event = { id = oe_eyalet.1116 }
 			}
 			else_if = {
 				limit = {
 					country_exists = IRO
 					IRO = { is_subject_of_type = core_eyalet }
 				}
-				country_event = { id = oe_eyalet.1115 }
+				country_event = { id = oe_eyalet.1117 }
 			}
 		}
 		ai_will_do = {
@@ -2996,14 +3047,14 @@ country_decisions = {
 		effect = {
 			if = {
 				limit = { NOT = { country_exists = IRQ } }
-				country_event = { id = oe_eyalet.1116 }
+				country_event = { id = oe_eyalet.1118 }
 			}
 			else_if = {
 				limit = {
 					country_exists = IRQ
 					IRQ = { is_subject_of_type = core_eyalet }
 				}
-				country_event = { id = oe_eyalet.1117 }
+				country_event = { id = oe_eyalet.1119 }
 			}
 		}
 		ai_will_do = {
@@ -3047,67 +3098,12 @@ country_decisions = {
 		effect = {
 			if = {
 				limit = { NOT = { country_exists = JAP } }
-				country_event = { id = oe_eyalet.1118 }
+				country_event = { id = oe_eyalet.1120 }
 			}
 			else_if = {
 				limit = {
 					country_exists = JAP
 					JAP = { is_subject_of_type = core_eyalet }
-				}
-				country_event = { id = oe_eyalet.1119 }
-			}
-		}
-		ai_will_do = {
-			factor = 0
-		}
-	}
-
-	# Jaunpur (JAU): create the eyalet or reorganise it.
-	oe_eyalet_decision_JAU = {
-		potential = {
-			OR = {
-				tag = TUR
-				tag = RUM
-			}
-			has_dlc = "Domination"
-			oe_tag_usable_JAU = yes
-			# Show only after the eyalet capital has been taken; once the
-			# eyalet exists, show when there is more eligible land to hand over.
-			OR = {
-				AND = {
-					country_exists = JAU
-					JAU = { is_subject_of_type = core_eyalet }
-					any_owned_province = {
-						oe_eyalet_eligible_province = yes
-						oe_province_targets_JAU = yes
-					}
-				}
-				# No historical capital known for this TAG: use owned target land.
-				any_owned_province = {
-					oe_eyalet_eligible_province = yes
-					oe_province_targets_JAU = yes
-				}
-			}
-		}
-		allow = {
-			oe_tag_usable_JAU = yes
-			any_owned_province = {
-				oe_eyalet_eligible_province = yes
-				custom_trigger_tooltip = {
-					tooltip = oe_eyalet_eligible_province_tt
-					oe_province_targets_JAU = yes
-				}
-			}
-		}
-		effect = {
-			if = {
-				limit = { NOT = { country_exists = JAU } }
-				country_event = { id = oe_eyalet.1120 }
-			}
-			else_if = {
-				limit = {
-					country_exists = JAU
-					JAU = { is_subject_of_type = core_eyalet }
 				}
 				country_event = { id = oe_eyalet.1121 }
 			}
@@ -3117,52 +3113,48 @@ country_decisions = {
 		}
 	}
 
-	# Jianzhou (JUR): create the eyalet or reorganise it.
-	oe_eyalet_decision_JUR = {
+	# Jaunpur (JNP): create the eyalet or reorganise it.
+	oe_eyalet_decision_JNP = {
 		potential = {
 			OR = {
 				tag = TUR
 				tag = RUM
 			}
 			has_dlc = "Domination"
-			oe_tag_usable_JUR = yes
+			oe_tag_usable_JNP = yes
 			# Show only after the eyalet capital has been taken; once the
 			# eyalet exists, show when there is more eligible land to hand over.
 			OR = {
+				owns = 555
 				AND = {
-					country_exists = JUR
-					JUR = { is_subject_of_type = core_eyalet }
+					country_exists = JNP
+					JNP = { is_subject_of_type = core_eyalet }
 					any_owned_province = {
 						oe_eyalet_eligible_province = yes
-						oe_province_targets_JUR = yes
+						oe_province_targets_JNP = yes
 					}
-				}
-				# No historical capital known for this TAG: use owned target land.
-				any_owned_province = {
-					oe_eyalet_eligible_province = yes
-					oe_province_targets_JUR = yes
 				}
 			}
 		}
 		allow = {
-			oe_tag_usable_JUR = yes
+			oe_tag_usable_JNP = yes
 			any_owned_province = {
 				oe_eyalet_eligible_province = yes
 				custom_trigger_tooltip = {
 					tooltip = oe_eyalet_eligible_province_tt
-					oe_province_targets_JUR = yes
+					oe_province_targets_JNP = yes
 				}
 			}
 		}
 		effect = {
 			if = {
-				limit = { NOT = { country_exists = JUR } }
+				limit = { NOT = { country_exists = JNP } }
 				country_event = { id = oe_eyalet.1122 }
 			}
 			else_if = {
 				limit = {
-					country_exists = JUR
-					JUR = { is_subject_of_type = core_eyalet }
+					country_exists = JNP
+					JNP = { is_subject_of_type = core_eyalet }
 				}
 				country_event = { id = oe_eyalet.1123 }
 			}
@@ -3172,7 +3164,7 @@ country_decisions = {
 		}
 	}
 
-	# Kazakh (KAZ): create the eyalet or reorganise it.
+	# Kazan (KAZ): create the eyalet or reorganise it.
 	oe_eyalet_decision_KAZ = {
 		potential = {
 			OR = {
@@ -3376,61 +3368,6 @@ country_decisions = {
 		}
 	}
 
-	# Kilwa (KIL): create the eyalet or reorganise it.
-	oe_eyalet_decision_KIL = {
-		potential = {
-			OR = {
-				tag = TUR
-				tag = RUM
-			}
-			has_dlc = "Domination"
-			oe_tag_usable_KIL = yes
-			# Show only after the eyalet capital has been taken; once the
-			# eyalet exists, show when there is more eligible land to hand over.
-			OR = {
-				AND = {
-					country_exists = KIL
-					KIL = { is_subject_of_type = core_eyalet }
-					any_owned_province = {
-						oe_eyalet_eligible_province = yes
-						oe_province_targets_KIL = yes
-					}
-				}
-				# No historical capital known for this TAG: use owned target land.
-				any_owned_province = {
-					oe_eyalet_eligible_province = yes
-					oe_province_targets_KIL = yes
-				}
-			}
-		}
-		allow = {
-			oe_tag_usable_KIL = yes
-			any_owned_province = {
-				oe_eyalet_eligible_province = yes
-				custom_trigger_tooltip = {
-					tooltip = oe_eyalet_eligible_province_tt
-					oe_province_targets_KIL = yes
-				}
-			}
-		}
-		effect = {
-			if = {
-				limit = { NOT = { country_exists = KIL } }
-				country_event = { id = oe_eyalet.1132 }
-			}
-			else_if = {
-				limit = {
-					country_exists = KIL
-					KIL = { is_subject_of_type = core_eyalet }
-				}
-				country_event = { id = oe_eyalet.1133 }
-			}
-		}
-		ai_will_do = {
-			factor = 0
-		}
-	}
-
 	# Cologne (KOL): create the eyalet or reorganise it.
 	oe_eyalet_decision_KOL = {
 		potential = {
@@ -3467,14 +3404,14 @@ country_decisions = {
 		effect = {
 			if = {
 				limit = { NOT = { country_exists = KOL } }
-				country_event = { id = oe_eyalet.1134 }
+				country_event = { id = oe_eyalet.1132 }
 			}
 			else_if = {
 				limit = {
 					country_exists = KOL
 					KOL = { is_subject_of_type = core_eyalet }
 				}
-				country_event = { id = oe_eyalet.1135 }
+				country_event = { id = oe_eyalet.1133 }
 			}
 		}
 		ai_will_do = {
@@ -3518,14 +3455,14 @@ country_decisions = {
 		effect = {
 			if = {
 				limit = { NOT = { country_exists = KON } }
-				country_event = { id = oe_eyalet.1136 }
+				country_event = { id = oe_eyalet.1134 }
 			}
 			else_if = {
 				limit = {
 					country_exists = KON
 					KON = { is_subject_of_type = core_eyalet }
 				}
-				country_event = { id = oe_eyalet.1137 }
+				country_event = { id = oe_eyalet.1135 }
 			}
 		}
 		ai_will_do = {
@@ -3569,14 +3506,14 @@ country_decisions = {
 		effect = {
 			if = {
 				limit = { NOT = { country_exists = KOR } }
-				country_event = { id = oe_eyalet.1138 }
+				country_event = { id = oe_eyalet.1136 }
 			}
 			else_if = {
 				limit = {
 					country_exists = KOR
 					KOR = { is_subject_of_type = core_eyalet }
 				}
-				country_event = { id = oe_eyalet.1139 }
+				country_event = { id = oe_eyalet.1137 }
 			}
 		}
 		ai_will_do = {
@@ -3620,14 +3557,14 @@ country_decisions = {
 		effect = {
 			if = {
 				limit = { NOT = { country_exists = KSH } }
-				country_event = { id = oe_eyalet.1140 }
+				country_event = { id = oe_eyalet.1138 }
 			}
 			else_if = {
 				limit = {
 					country_exists = KSH
 					KSH = { is_subject_of_type = core_eyalet }
 				}
-				country_event = { id = oe_eyalet.1141 }
+				country_event = { id = oe_eyalet.1139 }
 			}
 		}
 		ai_will_do = {
@@ -3635,54 +3572,50 @@ country_decisions = {
 		}
 	}
 
-	# Kazan (KZN): create the eyalet or reorganise it.
-	oe_eyalet_decision_KZN = {
+	# Kazakh (KZH): create the eyalet or reorganise it.
+	oe_eyalet_decision_KZH = {
 		potential = {
 			OR = {
 				tag = TUR
 				tag = RUM
 			}
 			has_dlc = "Domination"
-			oe_tag_usable_KZN = yes
+			oe_tag_usable_KZH = yes
 			# Show only after the eyalet capital has been taken; once the
 			# eyalet exists, show when there is more eligible land to hand over.
 			OR = {
+				owns = 1969
 				AND = {
-					country_exists = KZN
-					KZN = { is_subject_of_type = core_eyalet }
+					country_exists = KZH
+					KZH = { is_subject_of_type = core_eyalet }
 					any_owned_province = {
 						oe_eyalet_eligible_province = yes
-						oe_province_targets_KZN = yes
+						oe_province_targets_KZH = yes
 					}
-				}
-				# No historical capital known for this TAG: use owned target land.
-				any_owned_province = {
-					oe_eyalet_eligible_province = yes
-					oe_province_targets_KZN = yes
 				}
 			}
 		}
 		allow = {
-			oe_tag_usable_KZN = yes
+			oe_tag_usable_KZH = yes
 			any_owned_province = {
 				oe_eyalet_eligible_province = yes
 				custom_trigger_tooltip = {
 					tooltip = oe_eyalet_eligible_province_tt
-					oe_province_targets_KZN = yes
+					oe_province_targets_KZH = yes
 				}
 			}
 		}
 		effect = {
 			if = {
-				limit = { NOT = { country_exists = KZN } }
-				country_event = { id = oe_eyalet.1142 }
+				limit = { NOT = { country_exists = KZH } }
+				country_event = { id = oe_eyalet.1140 }
 			}
 			else_if = {
 				limit = {
-					country_exists = KZN
-					KZN = { is_subject_of_type = core_eyalet }
+					country_exists = KZH
+					KZH = { is_subject_of_type = core_eyalet }
 				}
-				country_event = { id = oe_eyalet.1143 }
+				country_event = { id = oe_eyalet.1141 }
 			}
 		}
 		ai_will_do = {
@@ -3726,14 +3659,14 @@ country_decisions = {
 		effect = {
 			if = {
 				limit = { NOT = { country_exists = LAN } }
-				country_event = { id = oe_eyalet.1144 }
+				country_event = { id = oe_eyalet.1142 }
 			}
 			else_if = {
 				limit = {
 					country_exists = LAN
 					LAN = { is_subject_of_type = core_eyalet }
 				}
-				country_event = { id = oe_eyalet.1145 }
+				country_event = { id = oe_eyalet.1143 }
 			}
 		}
 		ai_will_do = {
@@ -3777,14 +3710,14 @@ country_decisions = {
 		effect = {
 			if = {
 				limit = { NOT = { country_exists = LEB } }
-				country_event = { id = oe_eyalet.1146 }
+				country_event = { id = oe_eyalet.1144 }
 			}
 			else_if = {
 				limit = {
 					country_exists = LEB
 					LEB = { is_subject_of_type = core_eyalet }
 				}
-				country_event = { id = oe_eyalet.1147 }
+				country_event = { id = oe_eyalet.1145 }
 			}
 		}
 		ai_will_do = {
@@ -3828,14 +3761,14 @@ country_decisions = {
 		effect = {
 			if = {
 				limit = { NOT = { country_exists = LIT } }
-				country_event = { id = oe_eyalet.1148 }
+				country_event = { id = oe_eyalet.1146 }
 			}
 			else_if = {
 				limit = {
 					country_exists = LIT
 					LIT = { is_subject_of_type = core_eyalet }
 				}
-				country_event = { id = oe_eyalet.1149 }
+				country_event = { id = oe_eyalet.1147 }
 			}
 		}
 		ai_will_do = {
@@ -3879,14 +3812,14 @@ country_decisions = {
 		effect = {
 			if = {
 				limit = { NOT = { country_exists = LIV } }
-				country_event = { id = oe_eyalet.1150 }
+				country_event = { id = oe_eyalet.1148 }
 			}
 			else_if = {
 				limit = {
 					country_exists = LIV
 					LIV = { is_subject_of_type = core_eyalet }
 				}
-				country_event = { id = oe_eyalet.1151 }
+				country_event = { id = oe_eyalet.1149 }
 			}
 		}
 		ai_will_do = {
@@ -3930,14 +3863,14 @@ country_decisions = {
 		effect = {
 			if = {
 				limit = { NOT = { country_exists = LOR } }
-				country_event = { id = oe_eyalet.1152 }
+				country_event = { id = oe_eyalet.1150 }
 			}
 			else_if = {
 				limit = {
 					country_exists = LOR
 					LOR = { is_subject_of_type = core_eyalet }
 				}
-				country_event = { id = oe_eyalet.1153 }
+				country_event = { id = oe_eyalet.1151 }
 			}
 		}
 		ai_will_do = {
@@ -3981,14 +3914,14 @@ country_decisions = {
 		effect = {
 			if = {
 				limit = { NOT = { country_exists = LUN } }
-				country_event = { id = oe_eyalet.1154 }
+				country_event = { id = oe_eyalet.1152 }
 			}
 			else_if = {
 				limit = {
 					country_exists = LUN
 					LUN = { is_subject_of_type = core_eyalet }
 				}
-				country_event = { id = oe_eyalet.1155 }
+				country_event = { id = oe_eyalet.1153 }
 			}
 		}
 		ai_will_do = {
@@ -4032,12 +3965,63 @@ country_decisions = {
 		effect = {
 			if = {
 				limit = { NOT = { country_exists = LUX } }
-				country_event = { id = oe_eyalet.1156 }
+				country_event = { id = oe_eyalet.1154 }
 			}
 			else_if = {
 				limit = {
 					country_exists = LUX
 					LUX = { is_subject_of_type = core_eyalet }
+				}
+				country_event = { id = oe_eyalet.1155 }
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	# Madurai (MAD): create the eyalet or reorganise it.
+	oe_eyalet_decision_MAD = {
+		potential = {
+			OR = {
+				tag = TUR
+				tag = RUM
+			}
+			has_dlc = "Domination"
+			oe_tag_usable_MAD = yes
+			# Show only after the eyalet capital has been taken; once the
+			# eyalet exists, show when there is more eligible land to hand over.
+			OR = {
+				owns = 2101
+				AND = {
+					country_exists = MAD
+					MAD = { is_subject_of_type = core_eyalet }
+					any_owned_province = {
+						oe_eyalet_eligible_province = yes
+						oe_province_targets_MAD = yes
+					}
+				}
+			}
+		}
+		allow = {
+			oe_tag_usable_MAD = yes
+			any_owned_province = {
+				oe_eyalet_eligible_province = yes
+				custom_trigger_tooltip = {
+					tooltip = oe_eyalet_eligible_province_tt
+					oe_province_targets_MAD = yes
+				}
+			}
+		}
+		effect = {
+			if = {
+				limit = { NOT = { country_exists = MAD } }
+				country_event = { id = oe_eyalet.1156 }
+			}
+			else_if = {
+				limit = {
+					country_exists = MAD
+					MAD = { is_subject_of_type = core_eyalet }
 				}
 				country_event = { id = oe_eyalet.1157 }
 			}
@@ -4353,6 +4337,57 @@ country_decisions = {
 		}
 	}
 
+	# Muisca (MCA): create the eyalet or reorganise it.
+	oe_eyalet_decision_MCA = {
+		potential = {
+			OR = {
+				tag = TUR
+				tag = RUM
+			}
+			has_dlc = "Domination"
+			oe_tag_usable_MCA = yes
+			# Show only after the eyalet capital has been taken; once the
+			# eyalet exists, show when there is more eligible land to hand over.
+			OR = {
+				owns = 825
+				AND = {
+					country_exists = MCA
+					MCA = { is_subject_of_type = core_eyalet }
+					any_owned_province = {
+						oe_eyalet_eligible_province = yes
+						oe_province_targets_MCA = yes
+					}
+				}
+			}
+		}
+		allow = {
+			oe_tag_usable_MCA = yes
+			any_owned_province = {
+				oe_eyalet_eligible_province = yes
+				custom_trigger_tooltip = {
+					tooltip = oe_eyalet_eligible_province_tt
+					oe_province_targets_MCA = yes
+				}
+			}
+		}
+		effect = {
+			if = {
+				limit = { NOT = { country_exists = MCA } }
+				country_event = { id = oe_eyalet.1170 }
+			}
+			else_if = {
+				limit = {
+					country_exists = MCA
+					MCA = { is_subject_of_type = core_eyalet }
+				}
+				country_event = { id = oe_eyalet.1171 }
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
 	# Manchuria (MCH): create the eyalet or reorganise it.
 	oe_eyalet_decision_MCH = {
 		potential = {
@@ -4389,67 +4424,12 @@ country_decisions = {
 		effect = {
 			if = {
 				limit = { NOT = { country_exists = MCH } }
-				country_event = { id = oe_eyalet.1170 }
+				country_event = { id = oe_eyalet.1172 }
 			}
 			else_if = {
 				limit = {
 					country_exists = MCH
 					MCH = { is_subject_of_type = core_eyalet }
-				}
-				country_event = { id = oe_eyalet.1171 }
-			}
-		}
-		ai_will_do = {
-			factor = 0
-		}
-	}
-
-	# Madurai (MDU): create the eyalet or reorganise it.
-	oe_eyalet_decision_MDU = {
-		potential = {
-			OR = {
-				tag = TUR
-				tag = RUM
-			}
-			has_dlc = "Domination"
-			oe_tag_usable_MDU = yes
-			# Show only after the eyalet capital has been taken; once the
-			# eyalet exists, show when there is more eligible land to hand over.
-			OR = {
-				AND = {
-					country_exists = MDU
-					MDU = { is_subject_of_type = core_eyalet }
-					any_owned_province = {
-						oe_eyalet_eligible_province = yes
-						oe_province_targets_MDU = yes
-					}
-				}
-				# No historical capital known for this TAG: use owned target land.
-				any_owned_province = {
-					oe_eyalet_eligible_province = yes
-					oe_province_targets_MDU = yes
-				}
-			}
-		}
-		allow = {
-			oe_tag_usable_MDU = yes
-			any_owned_province = {
-				oe_eyalet_eligible_province = yes
-				custom_trigger_tooltip = {
-					tooltip = oe_eyalet_eligible_province_tt
-					oe_province_targets_MDU = yes
-				}
-			}
-		}
-		effect = {
-			if = {
-				limit = { NOT = { country_exists = MDU } }
-				country_event = { id = oe_eyalet.1172 }
-			}
-			else_if = {
-				limit = {
-					country_exists = MDU
-					MDU = { is_subject_of_type = core_eyalet }
 				}
 				country_event = { id = oe_eyalet.1173 }
 			}
@@ -4459,54 +4439,101 @@ country_decisions = {
 		}
 	}
 
-	# Milan (MIL): create the eyalet or reorganise it.
-	oe_eyalet_decision_MIL = {
+	# Mogadishu (MDI): create the eyalet or reorganise it.
+	oe_eyalet_decision_MDI = {
 		potential = {
 			OR = {
 				tag = TUR
 				tag = RUM
 			}
 			has_dlc = "Domination"
-			oe_tag_usable_MIL = yes
+			oe_tag_usable_MDI = yes
 			# Show only after the eyalet capital has been taken; once the
 			# eyalet exists, show when there is more eligible land to hand over.
 			OR = {
+				owns = 1205
 				AND = {
-					country_exists = MIL
-					MIL = { is_subject_of_type = core_eyalet }
+					country_exists = MDI
+					MDI = { is_subject_of_type = core_eyalet }
 					any_owned_province = {
 						oe_eyalet_eligible_province = yes
-						oe_province_targets_MIL = yes
+						oe_province_targets_MDI = yes
 					}
-				}
-				# No historical capital known for this TAG: use owned target land.
-				any_owned_province = {
-					oe_eyalet_eligible_province = yes
-					oe_province_targets_MIL = yes
 				}
 			}
 		}
 		allow = {
-			oe_tag_usable_MIL = yes
+			oe_tag_usable_MDI = yes
 			any_owned_province = {
 				oe_eyalet_eligible_province = yes
 				custom_trigger_tooltip = {
 					tooltip = oe_eyalet_eligible_province_tt
-					oe_province_targets_MIL = yes
+					oe_province_targets_MDI = yes
 				}
 			}
 		}
 		effect = {
 			if = {
-				limit = { NOT = { country_exists = MIL } }
+				limit = { NOT = { country_exists = MDI } }
 				country_event = { id = oe_eyalet.1174 }
 			}
 			else_if = {
 				limit = {
-					country_exists = MIL
-					MIL = { is_subject_of_type = core_eyalet }
+					country_exists = MDI
+					MDI = { is_subject_of_type = core_eyalet }
 				}
 				country_event = { id = oe_eyalet.1175 }
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	# Jianzhou (MJZ): create the eyalet or reorganise it.
+	oe_eyalet_decision_MJZ = {
+		potential = {
+			OR = {
+				tag = TUR
+				tag = RUM
+			}
+			has_dlc = "Domination"
+			oe_tag_usable_MJZ = yes
+			# Show only after the eyalet capital has been taken; once the
+			# eyalet exists, show when there is more eligible land to hand over.
+			OR = {
+				owns = 2111
+				AND = {
+					country_exists = MJZ
+					MJZ = { is_subject_of_type = core_eyalet }
+					any_owned_province = {
+						oe_eyalet_eligible_province = yes
+						oe_province_targets_MJZ = yes
+					}
+				}
+			}
+		}
+		allow = {
+			oe_tag_usable_MJZ = yes
+			any_owned_province = {
+				oe_eyalet_eligible_province = yes
+				custom_trigger_tooltip = {
+					tooltip = oe_eyalet_eligible_province_tt
+					oe_province_targets_MJZ = yes
+				}
+			}
+		}
+		effect = {
+			if = {
+				limit = { NOT = { country_exists = MJZ } }
+				country_event = { id = oe_eyalet.1176 }
+			}
+			else_if = {
+				limit = {
+					country_exists = MJZ
+					MJZ = { is_subject_of_type = core_eyalet }
+				}
+				country_event = { id = oe_eyalet.1177 }
 			}
 		}
 		ai_will_do = {
@@ -4550,14 +4577,14 @@ country_decisions = {
 		effect = {
 			if = {
 				limit = { NOT = { country_exists = MKL } }
-				country_event = { id = oe_eyalet.1176 }
+				country_event = { id = oe_eyalet.1178 }
 			}
 			else_if = {
 				limit = {
 					country_exists = MKL
 					MKL = { is_subject_of_type = core_eyalet }
 				}
-				country_event = { id = oe_eyalet.1177 }
+				country_event = { id = oe_eyalet.1179 }
 			}
 		}
 		ai_will_do = {
@@ -4601,14 +4628,65 @@ country_decisions = {
 		effect = {
 			if = {
 				limit = { NOT = { country_exists = MLC } }
-				country_event = { id = oe_eyalet.1178 }
+				country_event = { id = oe_eyalet.1180 }
 			}
 			else_if = {
 				limit = {
 					country_exists = MLC
 					MLC = { is_subject_of_type = core_eyalet }
 				}
-				country_event = { id = oe_eyalet.1179 }
+				country_event = { id = oe_eyalet.1181 }
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	# Milan (MLO): create the eyalet or reorganise it.
+	oe_eyalet_decision_MLO = {
+		potential = {
+			OR = {
+				tag = TUR
+				tag = RUM
+			}
+			has_dlc = "Domination"
+			oe_tag_usable_MLO = yes
+			# Show only after the eyalet capital has been taken; once the
+			# eyalet exists, show when there is more eligible land to hand over.
+			OR = {
+				owns = 104
+				AND = {
+					country_exists = MLO
+					MLO = { is_subject_of_type = core_eyalet }
+					any_owned_province = {
+						oe_eyalet_eligible_province = yes
+						oe_province_targets_MLO = yes
+					}
+				}
+			}
+		}
+		allow = {
+			oe_tag_usable_MLO = yes
+			any_owned_province = {
+				oe_eyalet_eligible_province = yes
+				custom_trigger_tooltip = {
+					tooltip = oe_eyalet_eligible_province_tt
+					oe_province_targets_MLO = yes
+				}
+			}
+		}
+		effect = {
+			if = {
+				limit = { NOT = { country_exists = MLO } }
+				country_event = { id = oe_eyalet.1182 }
+			}
+			else_if = {
+				limit = {
+					country_exists = MLO
+					MLO = { is_subject_of_type = core_eyalet }
+				}
+				country_event = { id = oe_eyalet.1183 }
 			}
 		}
 		ai_will_do = {
@@ -4652,14 +4730,14 @@ country_decisions = {
 		effect = {
 			if = {
 				limit = { NOT = { country_exists = MLW } }
-				country_event = { id = oe_eyalet.1180 }
+				country_event = { id = oe_eyalet.1184 }
 			}
 			else_if = {
 				limit = {
 					country_exists = MLW
 					MLW = { is_subject_of_type = core_eyalet }
 				}
-				country_event = { id = oe_eyalet.1181 }
+				country_event = { id = oe_eyalet.1185 }
 			}
 		}
 		ai_will_do = {
@@ -4667,7 +4745,7 @@ country_decisions = {
 		}
 	}
 
-	# Mongolia (MNG): create the eyalet or reorganise it.
+	# Ming (MNG): create the eyalet or reorganise it.
 	oe_eyalet_decision_MNG = {
 		potential = {
 			OR = {
@@ -4703,69 +4781,14 @@ country_decisions = {
 		effect = {
 			if = {
 				limit = { NOT = { country_exists = MNG } }
-				country_event = { id = oe_eyalet.1182 }
+				country_event = { id = oe_eyalet.1186 }
 			}
 			else_if = {
 				limit = {
 					country_exists = MNG
 					MNG = { is_subject_of_type = core_eyalet }
 				}
-				country_event = { id = oe_eyalet.1183 }
-			}
-		}
-		ai_will_do = {
-			factor = 0
-		}
-	}
-
-	# Mogadishu (MOG): create the eyalet or reorganise it.
-	oe_eyalet_decision_MOG = {
-		potential = {
-			OR = {
-				tag = TUR
-				tag = RUM
-			}
-			has_dlc = "Domination"
-			oe_tag_usable_MOG = yes
-			# Show only after the eyalet capital has been taken; once the
-			# eyalet exists, show when there is more eligible land to hand over.
-			OR = {
-				AND = {
-					country_exists = MOG
-					MOG = { is_subject_of_type = core_eyalet }
-					any_owned_province = {
-						oe_eyalet_eligible_province = yes
-						oe_province_targets_MOG = yes
-					}
-				}
-				# No historical capital known for this TAG: use owned target land.
-				any_owned_province = {
-					oe_eyalet_eligible_province = yes
-					oe_province_targets_MOG = yes
-				}
-			}
-		}
-		allow = {
-			oe_tag_usable_MOG = yes
-			any_owned_province = {
-				oe_eyalet_eligible_province = yes
-				custom_trigger_tooltip = {
-					tooltip = oe_eyalet_eligible_province_tt
-					oe_province_targets_MOG = yes
-				}
-			}
-		}
-		effect = {
-			if = {
-				limit = { NOT = { country_exists = MOG } }
-				country_event = { id = oe_eyalet.1184 }
-			}
-			else_if = {
-				limit = {
-					country_exists = MOG
-					MOG = { is_subject_of_type = core_eyalet }
-				}
-				country_event = { id = oe_eyalet.1185 }
+				country_event = { id = oe_eyalet.1187 }
 			}
 		}
 		ai_will_do = {
@@ -4809,14 +4832,14 @@ country_decisions = {
 		effect = {
 			if = {
 				limit = { NOT = { country_exists = MOL } }
-				country_event = { id = oe_eyalet.1186 }
+				country_event = { id = oe_eyalet.1188 }
 			}
 			else_if = {
 				limit = {
 					country_exists = MOL
 					MOL = { is_subject_of_type = core_eyalet }
 				}
-				country_event = { id = oe_eyalet.1187 }
+				country_event = { id = oe_eyalet.1189 }
 			}
 		}
 		ai_will_do = {
@@ -4860,67 +4883,12 @@ country_decisions = {
 		effect = {
 			if = {
 				limit = { NOT = { country_exists = MOR } }
-				country_event = { id = oe_eyalet.1188 }
+				country_event = { id = oe_eyalet.1190 }
 			}
 			else_if = {
 				limit = {
 					country_exists = MOR
 					MOR = { is_subject_of_type = core_eyalet }
-				}
-				country_event = { id = oe_eyalet.1189 }
-			}
-		}
-		ai_will_do = {
-			factor = 0
-		}
-	}
-
-	# Muisca (MUI): create the eyalet or reorganise it.
-	oe_eyalet_decision_MUI = {
-		potential = {
-			OR = {
-				tag = TUR
-				tag = RUM
-			}
-			has_dlc = "Domination"
-			oe_tag_usable_MUI = yes
-			# Show only after the eyalet capital has been taken; once the
-			# eyalet exists, show when there is more eligible land to hand over.
-			OR = {
-				AND = {
-					country_exists = MUI
-					MUI = { is_subject_of_type = core_eyalet }
-					any_owned_province = {
-						oe_eyalet_eligible_province = yes
-						oe_province_targets_MUI = yes
-					}
-				}
-				# No historical capital known for this TAG: use owned target land.
-				any_owned_province = {
-					oe_eyalet_eligible_province = yes
-					oe_province_targets_MUI = yes
-				}
-			}
-		}
-		allow = {
-			oe_tag_usable_MUI = yes
-			any_owned_province = {
-				oe_eyalet_eligible_province = yes
-				custom_trigger_tooltip = {
-					tooltip = oe_eyalet_eligible_province_tt
-					oe_province_targets_MUI = yes
-				}
-			}
-		}
-		effect = {
-			if = {
-				limit = { NOT = { country_exists = MUI } }
-				country_event = { id = oe_eyalet.1190 }
-			}
-			else_if = {
-				limit = {
-					country_exists = MUI
-					MUI = { is_subject_of_type = core_eyalet }
 				}
 				country_event = { id = oe_eyalet.1191 }
 			}
@@ -5083,61 +5051,6 @@ country_decisions = {
 		}
 	}
 
-	# Nepal (NEP): create the eyalet or reorganise it.
-	oe_eyalet_decision_NEP = {
-		potential = {
-			OR = {
-				tag = TUR
-				tag = RUM
-			}
-			has_dlc = "Domination"
-			oe_tag_usable_NEP = yes
-			# Show only after the eyalet capital has been taken; once the
-			# eyalet exists, show when there is more eligible land to hand over.
-			OR = {
-				AND = {
-					country_exists = NEP
-					NEP = { is_subject_of_type = core_eyalet }
-					any_owned_province = {
-						oe_eyalet_eligible_province = yes
-						oe_province_targets_NEP = yes
-					}
-				}
-				# No historical capital known for this TAG: use owned target land.
-				any_owned_province = {
-					oe_eyalet_eligible_province = yes
-					oe_province_targets_NEP = yes
-				}
-			}
-		}
-		allow = {
-			oe_tag_usable_NEP = yes
-			any_owned_province = {
-				oe_eyalet_eligible_province = yes
-				custom_trigger_tooltip = {
-					tooltip = oe_eyalet_eligible_province_tt
-					oe_province_targets_NEP = yes
-				}
-			}
-		}
-		effect = {
-			if = {
-				limit = { NOT = { country_exists = NEP } }
-				country_event = { id = oe_eyalet.1198 }
-			}
-			else_if = {
-				limit = {
-					country_exists = NEP
-					NEP = { is_subject_of_type = core_eyalet }
-				}
-				country_event = { id = oe_eyalet.1199 }
-			}
-		}
-		ai_will_do = {
-			factor = 0
-		}
-	}
-
 	# Nogai (NOG): create the eyalet or reorganise it.
 	oe_eyalet_decision_NOG = {
 		potential = {
@@ -5174,14 +5087,14 @@ country_decisions = {
 		effect = {
 			if = {
 				limit = { NOT = { country_exists = NOG } }
-				country_event = { id = oe_eyalet.1200 }
+				country_event = { id = oe_eyalet.1198 }
 			}
 			else_if = {
 				limit = {
 					country_exists = NOG
 					NOG = { is_subject_of_type = core_eyalet }
 				}
-				country_event = { id = oe_eyalet.1201 }
+				country_event = { id = oe_eyalet.1199 }
 			}
 		}
 		ai_will_do = {
@@ -5225,12 +5138,63 @@ country_decisions = {
 		effect = {
 			if = {
 				limit = { NOT = { country_exists = NOR } }
-				country_event = { id = oe_eyalet.1202 }
+				country_event = { id = oe_eyalet.1200 }
 			}
 			else_if = {
 				limit = {
 					country_exists = NOR
 					NOR = { is_subject_of_type = core_eyalet }
+				}
+				country_event = { id = oe_eyalet.1201 }
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	# Nepal (NPL): create the eyalet or reorganise it.
+	oe_eyalet_decision_NPL = {
+		potential = {
+			OR = {
+				tag = TUR
+				tag = RUM
+			}
+			has_dlc = "Domination"
+			oe_tag_usable_NPL = yes
+			# Show only after the eyalet capital has been taken; once the
+			# eyalet exists, show when there is more eligible land to hand over.
+			OR = {
+				owns = 557
+				AND = {
+					country_exists = NPL
+					NPL = { is_subject_of_type = core_eyalet }
+					any_owned_province = {
+						oe_eyalet_eligible_province = yes
+						oe_province_targets_NPL = yes
+					}
+				}
+			}
+		}
+		allow = {
+			oe_tag_usable_NPL = yes
+			any_owned_province = {
+				oe_eyalet_eligible_province = yes
+				custom_trigger_tooltip = {
+					tooltip = oe_eyalet_eligible_province_tt
+					oe_province_targets_NPL = yes
+				}
+			}
+		}
+		effect = {
+			if = {
+				limit = { NOT = { country_exists = NPL } }
+				country_event = { id = oe_eyalet.1202 }
+			}
+			else_if = {
+				limit = {
+					country_exists = NPL
+					NPL = { is_subject_of_type = core_eyalet }
 				}
 				country_event = { id = oe_eyalet.1203 }
 			}
@@ -5750,61 +5714,6 @@ country_decisions = {
 		}
 	}
 
-	# Ruthenia (RUT): create the eyalet or reorganise it.
-	oe_eyalet_decision_RUT = {
-		potential = {
-			OR = {
-				tag = TUR
-				tag = RUM
-			}
-			has_dlc = "Domination"
-			oe_tag_usable_RUT = yes
-			# Show only after the eyalet capital has been taken; once the
-			# eyalet exists, show when there is more eligible land to hand over.
-			OR = {
-				AND = {
-					country_exists = RUT
-					RUT = { is_subject_of_type = core_eyalet }
-					any_owned_province = {
-						oe_eyalet_eligible_province = yes
-						oe_province_targets_RUT = yes
-					}
-				}
-				# No historical capital known for this TAG: use owned target land.
-				any_owned_province = {
-					oe_eyalet_eligible_province = yes
-					oe_province_targets_RUT = yes
-				}
-			}
-		}
-		allow = {
-			oe_tag_usable_RUT = yes
-			any_owned_province = {
-				oe_eyalet_eligible_province = yes
-				custom_trigger_tooltip = {
-					tooltip = oe_eyalet_eligible_province_tt
-					oe_province_targets_RUT = yes
-				}
-			}
-		}
-		effect = {
-			if = {
-				limit = { NOT = { country_exists = RUT } }
-				country_event = { id = oe_eyalet.1224 }
-			}
-			else_if = {
-				limit = {
-					country_exists = RUT
-					RUT = { is_subject_of_type = core_eyalet }
-				}
-				country_event = { id = oe_eyalet.1225 }
-			}
-		}
-		ai_will_do = {
-			factor = 0
-		}
-	}
-
 	# Salzburg (SAL): create the eyalet or reorganise it.
 	oe_eyalet_decision_SAL = {
 		potential = {
@@ -5841,14 +5750,14 @@ country_decisions = {
 		effect = {
 			if = {
 				limit = { NOT = { country_exists = SAL } }
-				country_event = { id = oe_eyalet.1226 }
+				country_event = { id = oe_eyalet.1224 }
 			}
 			else_if = {
 				limit = {
 					country_exists = SAL
 					SAL = { is_subject_of_type = core_eyalet }
 				}
-				country_event = { id = oe_eyalet.1227 }
+				country_event = { id = oe_eyalet.1225 }
 			}
 		}
 		ai_will_do = {
@@ -5892,14 +5801,14 @@ country_decisions = {
 		effect = {
 			if = {
 				limit = { NOT = { country_exists = SAR } }
-				country_event = { id = oe_eyalet.1228 }
+				country_event = { id = oe_eyalet.1226 }
 			}
 			else_if = {
 				limit = {
 					country_exists = SAR
 					SAR = { is_subject_of_type = core_eyalet }
 				}
-				country_event = { id = oe_eyalet.1229 }
+				country_event = { id = oe_eyalet.1227 }
 			}
 		}
 		ai_will_do = {
@@ -5943,14 +5852,14 @@ country_decisions = {
 		effect = {
 			if = {
 				limit = { NOT = { country_exists = SAV } }
-				country_event = { id = oe_eyalet.1230 }
+				country_event = { id = oe_eyalet.1228 }
 			}
 			else_if = {
 				limit = {
 					country_exists = SAV
 					SAV = { is_subject_of_type = core_eyalet }
 				}
-				country_event = { id = oe_eyalet.1231 }
+				country_event = { id = oe_eyalet.1229 }
 			}
 		}
 		ai_will_do = {
@@ -5994,14 +5903,14 @@ country_decisions = {
 		effect = {
 			if = {
 				limit = { NOT = { country_exists = SAX } }
-				country_event = { id = oe_eyalet.1232 }
+				country_event = { id = oe_eyalet.1230 }
 			}
 			else_if = {
 				limit = {
 					country_exists = SAX
 					SAX = { is_subject_of_type = core_eyalet }
 				}
-				country_event = { id = oe_eyalet.1233 }
+				country_event = { id = oe_eyalet.1231 }
 			}
 		}
 		ai_will_do = {
@@ -6045,14 +5954,14 @@ country_decisions = {
 		effect = {
 			if = {
 				limit = { NOT = { country_exists = SCO } }
-				country_event = { id = oe_eyalet.1234 }
+				country_event = { id = oe_eyalet.1232 }
 			}
 			else_if = {
 				limit = {
 					country_exists = SCO
 					SCO = { is_subject_of_type = core_eyalet }
 				}
-				country_event = { id = oe_eyalet.1235 }
+				country_event = { id = oe_eyalet.1233 }
 			}
 		}
 		ai_will_do = {
@@ -6096,14 +6005,14 @@ country_decisions = {
 		effect = {
 			if = {
 				limit = { NOT = { country_exists = SHL } }
-				country_event = { id = oe_eyalet.1236 }
+				country_event = { id = oe_eyalet.1234 }
 			}
 			else_if = {
 				limit = {
 					country_exists = SHL
 					SHL = { is_subject_of_type = core_eyalet }
 				}
-				country_event = { id = oe_eyalet.1237 }
+				country_event = { id = oe_eyalet.1235 }
 			}
 		}
 		ai_will_do = {
@@ -6147,14 +6056,14 @@ country_decisions = {
 		effect = {
 			if = {
 				limit = { NOT = { country_exists = SIA } }
-				country_event = { id = oe_eyalet.1238 }
+				country_event = { id = oe_eyalet.1236 }
 			}
 			else_if = {
 				limit = {
 					country_exists = SIA
 					SIA = { is_subject_of_type = core_eyalet }
 				}
-				country_event = { id = oe_eyalet.1239 }
+				country_event = { id = oe_eyalet.1237 }
 			}
 		}
 		ai_will_do = {
@@ -6198,14 +6107,14 @@ country_decisions = {
 		effect = {
 			if = {
 				limit = { NOT = { country_exists = SIB } }
-				country_event = { id = oe_eyalet.1240 }
+				country_event = { id = oe_eyalet.1238 }
 			}
 			else_if = {
 				limit = {
 					country_exists = SIB
 					SIB = { is_subject_of_type = core_eyalet }
 				}
-				country_event = { id = oe_eyalet.1241 }
+				country_event = { id = oe_eyalet.1239 }
 			}
 		}
 		ai_will_do = {
@@ -6249,14 +6158,14 @@ country_decisions = {
 		effect = {
 			if = {
 				limit = { NOT = { country_exists = SIC } }
-				country_event = { id = oe_eyalet.1242 }
+				country_event = { id = oe_eyalet.1240 }
 			}
 			else_if = {
 				limit = {
 					country_exists = SIC
 					SIC = { is_subject_of_type = core_eyalet }
 				}
-				country_event = { id = oe_eyalet.1243 }
+				country_event = { id = oe_eyalet.1241 }
 			}
 		}
 		ai_will_do = {
@@ -6300,14 +6209,14 @@ country_decisions = {
 		effect = {
 			if = {
 				limit = { NOT = { country_exists = SIL } }
-				country_event = { id = oe_eyalet.1244 }
+				country_event = { id = oe_eyalet.1242 }
 			}
 			else_if = {
 				limit = {
 					country_exists = SIL
 					SIL = { is_subject_of_type = core_eyalet }
 				}
-				country_event = { id = oe_eyalet.1245 }
+				country_event = { id = oe_eyalet.1243 }
 			}
 		}
 		ai_will_do = {
@@ -6351,14 +6260,14 @@ country_decisions = {
 		effect = {
 			if = {
 				limit = { NOT = { country_exists = SIO } }
-				country_event = { id = oe_eyalet.1246 }
+				country_event = { id = oe_eyalet.1244 }
 			}
 			else_if = {
 				limit = {
 					country_exists = SIO
 					SIO = { is_subject_of_type = core_eyalet }
 				}
-				country_event = { id = oe_eyalet.1247 }
+				country_event = { id = oe_eyalet.1245 }
 			}
 		}
 		ai_will_do = {
@@ -6402,14 +6311,14 @@ country_decisions = {
 		effect = {
 			if = {
 				limit = { NOT = { country_exists = SND } }
-				country_event = { id = oe_eyalet.1248 }
+				country_event = { id = oe_eyalet.1246 }
 			}
 			else_if = {
 				limit = {
 					country_exists = SND
 					SND = { is_subject_of_type = core_eyalet }
 				}
-				country_event = { id = oe_eyalet.1249 }
+				country_event = { id = oe_eyalet.1247 }
 			}
 		}
 		ai_will_do = {
@@ -6453,14 +6362,14 @@ country_decisions = {
 		effect = {
 			if = {
 				limit = { NOT = { country_exists = SON } }
-				country_event = { id = oe_eyalet.1250 }
+				country_event = { id = oe_eyalet.1248 }
 			}
 			else_if = {
 				limit = {
 					country_exists = SON
 					SON = { is_subject_of_type = core_eyalet }
 				}
-				country_event = { id = oe_eyalet.1251 }
+				country_event = { id = oe_eyalet.1249 }
 			}
 		}
 		ai_will_do = {
@@ -6504,14 +6413,14 @@ country_decisions = {
 		effect = {
 			if = {
 				limit = { NOT = { country_exists = SRV } }
-				country_event = { id = oe_eyalet.1252 }
+				country_event = { id = oe_eyalet.1250 }
 			}
 			else_if = {
 				limit = {
 					country_exists = SRV
 					SRV = { is_subject_of_type = core_eyalet }
 				}
-				country_event = { id = oe_eyalet.1253 }
+				country_event = { id = oe_eyalet.1251 }
 			}
 		}
 		ai_will_do = {
@@ -6555,65 +6464,14 @@ country_decisions = {
 		effect = {
 			if = {
 				limit = { NOT = { country_exists = STY } }
-				country_event = { id = oe_eyalet.1254 }
+				country_event = { id = oe_eyalet.1252 }
 			}
 			else_if = {
 				limit = {
 					country_exists = STY
 					STY = { is_subject_of_type = core_eyalet }
 				}
-				country_event = { id = oe_eyalet.1255 }
-			}
-		}
-		ai_will_do = {
-			factor = 0
-		}
-	}
-
-	# Swahili (SWA): create the eyalet or reorganise it.
-	oe_eyalet_decision_SWA = {
-		potential = {
-			OR = {
-				tag = TUR
-				tag = RUM
-			}
-			has_dlc = "Domination"
-			oe_tag_usable_SWA = yes
-			# Show only after the eyalet capital has been taken; once the
-			# eyalet exists, show when there is more eligible land to hand over.
-			OR = {
-				owns = 1872
-				AND = {
-					country_exists = SWA
-					SWA = { is_subject_of_type = core_eyalet }
-					any_owned_province = {
-						oe_eyalet_eligible_province = yes
-						oe_province_targets_SWA = yes
-					}
-				}
-			}
-		}
-		allow = {
-			oe_tag_usable_SWA = yes
-			any_owned_province = {
-				oe_eyalet_eligible_province = yes
-				custom_trigger_tooltip = {
-					tooltip = oe_eyalet_eligible_province_tt
-					oe_province_targets_SWA = yes
-				}
-			}
-		}
-		effect = {
-			if = {
-				limit = { NOT = { country_exists = SWA } }
-				country_event = { id = oe_eyalet.1256 }
-			}
-			else_if = {
-				limit = {
-					country_exists = SWA
-					SWA = { is_subject_of_type = core_eyalet }
-				}
-				country_event = { id = oe_eyalet.1257 }
+				country_event = { id = oe_eyalet.1253 }
 			}
 		}
 		ai_will_do = {
@@ -6657,14 +6515,14 @@ country_decisions = {
 		effect = {
 			if = {
 				limit = { NOT = { country_exists = SWE } }
-				country_event = { id = oe_eyalet.1258 }
+				country_event = { id = oe_eyalet.1254 }
 			}
 			else_if = {
 				limit = {
 					country_exists = SWE
 					SWE = { is_subject_of_type = core_eyalet }
 				}
-				country_event = { id = oe_eyalet.1259 }
+				country_event = { id = oe_eyalet.1255 }
 			}
 		}
 		ai_will_do = {
@@ -6708,14 +6566,14 @@ country_decisions = {
 		effect = {
 			if = {
 				limit = { NOT = { country_exists = SWI } }
-				country_event = { id = oe_eyalet.1260 }
+				country_event = { id = oe_eyalet.1256 }
 			}
 			else_if = {
 				limit = {
 					country_exists = SWI
 					SWI = { is_subject_of_type = core_eyalet }
 				}
-				country_event = { id = oe_eyalet.1261 }
+				country_event = { id = oe_eyalet.1257 }
 			}
 		}
 		ai_will_do = {
@@ -6759,14 +6617,14 @@ country_decisions = {
 		effect = {
 			if = {
 				limit = { NOT = { country_exists = SYR } }
-				country_event = { id = oe_eyalet.1262 }
+				country_event = { id = oe_eyalet.1258 }
 			}
 			else_if = {
 				limit = {
 					country_exists = SYR
 					SYR = { is_subject_of_type = core_eyalet }
 				}
-				country_event = { id = oe_eyalet.1263 }
+				country_event = { id = oe_eyalet.1259 }
 			}
 		}
 		ai_will_do = {
@@ -6810,14 +6668,65 @@ country_decisions = {
 		effect = {
 			if = {
 				limit = { NOT = { country_exists = TAB } }
-				country_event = { id = oe_eyalet.1264 }
+				country_event = { id = oe_eyalet.1260 }
 			}
 			else_if = {
 				limit = {
 					country_exists = TAB
 					TAB = { is_subject_of_type = core_eyalet }
 				}
-				country_event = { id = oe_eyalet.1265 }
+				country_event = { id = oe_eyalet.1261 }
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	# Burma (TAU): create the eyalet or reorganise it.
+	oe_eyalet_decision_TAU = {
+		potential = {
+			OR = {
+				tag = TUR
+				tag = RUM
+			}
+			has_dlc = "Domination"
+			oe_tag_usable_TAU = yes
+			# Show only after the eyalet capital has been taken; once the
+			# eyalet exists, show when there is more eligible land to hand over.
+			OR = {
+				owns = 585
+				AND = {
+					country_exists = TAU
+					TAU = { is_subject_of_type = core_eyalet }
+					any_owned_province = {
+						oe_eyalet_eligible_province = yes
+						oe_province_targets_TAU = yes
+					}
+				}
+			}
+		}
+		allow = {
+			oe_tag_usable_TAU = yes
+			any_owned_province = {
+				oe_eyalet_eligible_province = yes
+				custom_trigger_tooltip = {
+					tooltip = oe_eyalet_eligible_province_tt
+					oe_province_targets_TAU = yes
+				}
+			}
+		}
+		effect = {
+			if = {
+				limit = { NOT = { country_exists = TAU } }
+				country_event = { id = oe_eyalet.1262 }
+			}
+			else_if = {
+				limit = {
+					country_exists = TAU
+					TAU = { is_subject_of_type = core_eyalet }
+				}
+				country_event = { id = oe_eyalet.1263 }
 			}
 		}
 		ai_will_do = {
@@ -6861,14 +6770,14 @@ country_decisions = {
 		effect = {
 			if = {
 				limit = { NOT = { country_exists = TEU } }
-				country_event = { id = oe_eyalet.1266 }
+				country_event = { id = oe_eyalet.1264 }
 			}
 			else_if = {
 				limit = {
 					country_exists = TEU
 					TEU = { is_subject_of_type = core_eyalet }
 				}
-				country_event = { id = oe_eyalet.1267 }
+				country_event = { id = oe_eyalet.1265 }
 			}
 		}
 		ai_will_do = {
@@ -6912,14 +6821,14 @@ country_decisions = {
 		effect = {
 			if = {
 				limit = { NOT = { country_exists = THU } }
-				country_event = { id = oe_eyalet.1268 }
+				country_event = { id = oe_eyalet.1266 }
 			}
 			else_if = {
 				limit = {
 					country_exists = THU
 					THU = { is_subject_of_type = core_eyalet }
 				}
-				country_event = { id = oe_eyalet.1269 }
+				country_event = { id = oe_eyalet.1267 }
 			}
 		}
 		ai_will_do = {
@@ -6963,12 +6872,63 @@ country_decisions = {
 		effect = {
 			if = {
 				limit = { NOT = { country_exists = TIB } }
-				country_event = { id = oe_eyalet.1270 }
+				country_event = { id = oe_eyalet.1268 }
 			}
 			else_if = {
 				limit = {
 					country_exists = TIB
 					TIB = { is_subject_of_type = core_eyalet }
+				}
+				country_event = { id = oe_eyalet.1269 }
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	# Tupi (TPA): create the eyalet or reorganise it.
+	oe_eyalet_decision_TPA = {
+		potential = {
+			OR = {
+				tag = TUR
+				tag = RUM
+			}
+			has_dlc = "Domination"
+			oe_tag_usable_TPA = yes
+			# Show only after the eyalet capital has been taken; once the
+			# eyalet exists, show when there is more eligible land to hand over.
+			OR = {
+				owns = 748
+				AND = {
+					country_exists = TPA
+					TPA = { is_subject_of_type = core_eyalet }
+					any_owned_province = {
+						oe_eyalet_eligible_province = yes
+						oe_province_targets_TPA = yes
+					}
+				}
+			}
+		}
+		allow = {
+			oe_tag_usable_TPA = yes
+			any_owned_province = {
+				oe_eyalet_eligible_province = yes
+				custom_trigger_tooltip = {
+					tooltip = oe_eyalet_eligible_province_tt
+					oe_province_targets_TPA = yes
+				}
+			}
+		}
+		effect = {
+			if = {
+				limit = { NOT = { country_exists = TPA } }
+				country_event = { id = oe_eyalet.1270 }
+			}
+			else_if = {
+				limit = {
+					country_exists = TPA
+					TPA = { is_subject_of_type = core_eyalet }
 				}
 				country_event = { id = oe_eyalet.1271 }
 			}
@@ -7080,61 +7040,6 @@ country_decisions = {
 		}
 	}
 
-	# Tupi (TUP): create the eyalet or reorganise it.
-	oe_eyalet_decision_TUP = {
-		potential = {
-			OR = {
-				tag = TUR
-				tag = RUM
-			}
-			has_dlc = "Domination"
-			oe_tag_usable_TUP = yes
-			# Show only after the eyalet capital has been taken; once the
-			# eyalet exists, show when there is more eligible land to hand over.
-			OR = {
-				AND = {
-					country_exists = TUP
-					TUP = { is_subject_of_type = core_eyalet }
-					any_owned_province = {
-						oe_eyalet_eligible_province = yes
-						oe_province_targets_TUP = yes
-					}
-				}
-				# No historical capital known for this TAG: use owned target land.
-				any_owned_province = {
-					oe_eyalet_eligible_province = yes
-					oe_province_targets_TUP = yes
-				}
-			}
-		}
-		allow = {
-			oe_tag_usable_TUP = yes
-			any_owned_province = {
-				oe_eyalet_eligible_province = yes
-				custom_trigger_tooltip = {
-					tooltip = oe_eyalet_eligible_province_tt
-					oe_province_targets_TUP = yes
-				}
-			}
-		}
-		effect = {
-			if = {
-				limit = { NOT = { country_exists = TUP } }
-				country_event = { id = oe_eyalet.1276 }
-			}
-			else_if = {
-				limit = {
-					country_exists = TUP
-					TUP = { is_subject_of_type = core_eyalet }
-				}
-				country_event = { id = oe_eyalet.1277 }
-			}
-		}
-		ai_will_do = {
-			factor = 0
-		}
-	}
-
 	# Tuscany (TUS): create the eyalet or reorganise it.
 	oe_eyalet_decision_TUS = {
 		potential = {
@@ -7171,14 +7076,14 @@ country_decisions = {
 		effect = {
 			if = {
 				limit = { NOT = { country_exists = TUS } }
-				country_event = { id = oe_eyalet.1278 }
+				country_event = { id = oe_eyalet.1276 }
 			}
 			else_if = {
 				limit = {
 					country_exists = TUS
 					TUS = { is_subject_of_type = core_eyalet }
 				}
-				country_event = { id = oe_eyalet.1279 }
+				country_event = { id = oe_eyalet.1277 }
 			}
 		}
 		ai_will_do = {
@@ -7222,14 +7127,14 @@ country_decisions = {
 		effect = {
 			if = {
 				limit = { NOT = { country_exists = TYR } }
-				country_event = { id = oe_eyalet.1280 }
+				country_event = { id = oe_eyalet.1278 }
 			}
 			else_if = {
 				limit = {
 					country_exists = TYR
 					TYR = { is_subject_of_type = core_eyalet }
 				}
-				country_event = { id = oe_eyalet.1281 }
+				country_event = { id = oe_eyalet.1279 }
 			}
 		}
 		ai_will_do = {
@@ -7273,14 +7178,14 @@ country_decisions = {
 		effect = {
 			if = {
 				limit = { NOT = { country_exists = UTR } }
-				country_event = { id = oe_eyalet.1282 }
+				country_event = { id = oe_eyalet.1280 }
 			}
 			else_if = {
 				limit = {
 					country_exists = UTR
 					UTR = { is_subject_of_type = core_eyalet }
 				}
-				country_event = { id = oe_eyalet.1283 }
+				country_event = { id = oe_eyalet.1281 }
 			}
 		}
 		ai_will_do = {
@@ -7324,14 +7229,14 @@ country_decisions = {
 		effect = {
 			if = {
 				limit = { NOT = { country_exists = VEN } }
-				country_event = { id = oe_eyalet.1284 }
+				country_event = { id = oe_eyalet.1282 }
 			}
 			else_if = {
 				limit = {
 					country_exists = VEN
 					VEN = { is_subject_of_type = core_eyalet }
 				}
-				country_event = { id = oe_eyalet.1285 }
+				country_event = { id = oe_eyalet.1283 }
 			}
 		}
 		ai_will_do = {
@@ -7375,14 +7280,14 @@ country_decisions = {
 		effect = {
 			if = {
 				limit = { NOT = { country_exists = VIJ } }
-				country_event = { id = oe_eyalet.1286 }
+				country_event = { id = oe_eyalet.1284 }
 			}
 			else_if = {
 				limit = {
 					country_exists = VIJ
 					VIJ = { is_subject_of_type = core_eyalet }
 				}
-				country_event = { id = oe_eyalet.1287 }
+				country_event = { id = oe_eyalet.1285 }
 			}
 		}
 		ai_will_do = {
@@ -7426,14 +7331,14 @@ country_decisions = {
 		effect = {
 			if = {
 				limit = { NOT = { country_exists = WAL } }
-				country_event = { id = oe_eyalet.1288 }
+				country_event = { id = oe_eyalet.1286 }
 			}
 			else_if = {
 				limit = {
 					country_exists = WAL
 					WAL = { is_subject_of_type = core_eyalet }
 				}
-				country_event = { id = oe_eyalet.1289 }
+				country_event = { id = oe_eyalet.1287 }
 			}
 		}
 		ai_will_do = {
@@ -7477,14 +7382,14 @@ country_decisions = {
 		effect = {
 			if = {
 				limit = { NOT = { country_exists = WES } }
-				country_event = { id = oe_eyalet.1290 }
+				country_event = { id = oe_eyalet.1288 }
 			}
 			else_if = {
 				limit = {
 					country_exists = WES
 					WES = { is_subject_of_type = core_eyalet }
 				}
-				country_event = { id = oe_eyalet.1291 }
+				country_event = { id = oe_eyalet.1289 }
 			}
 		}
 		ai_will_do = {
@@ -7528,14 +7433,14 @@ country_decisions = {
 		effect = {
 			if = {
 				limit = { NOT = { country_exists = WLS } }
-				country_event = { id = oe_eyalet.1292 }
+				country_event = { id = oe_eyalet.1290 }
 			}
 			else_if = {
 				limit = {
 					country_exists = WLS
 					WLS = { is_subject_of_type = core_eyalet }
 				}
-				country_event = { id = oe_eyalet.1293 }
+				country_event = { id = oe_eyalet.1291 }
 			}
 		}
 		ai_will_do = {
@@ -7579,14 +7484,14 @@ country_decisions = {
 		effect = {
 			if = {
 				limit = { NOT = { country_exists = WUR } }
-				country_event = { id = oe_eyalet.1294 }
+				country_event = { id = oe_eyalet.1292 }
 			}
 			else_if = {
 				limit = {
 					country_exists = WUR
 					WUR = { is_subject_of_type = core_eyalet }
 				}
-				country_event = { id = oe_eyalet.1295 }
+				country_event = { id = oe_eyalet.1293 }
 			}
 		}
 		ai_will_do = {
@@ -7630,14 +7535,14 @@ country_decisions = {
 		effect = {
 			if = {
 				limit = { NOT = { country_exists = YEM } }
-				country_event = { id = oe_eyalet.1296 }
+				country_event = { id = oe_eyalet.1294 }
 			}
 			else_if = {
 				limit = {
 					country_exists = YEM
 					YEM = { is_subject_of_type = core_eyalet }
 				}
-				country_event = { id = oe_eyalet.1297 }
+				country_event = { id = oe_eyalet.1295 }
 			}
 		}
 		ai_will_do = {
@@ -7645,50 +7550,50 @@ country_decisions = {
 		}
 	}
 
-	# Zimbabwe (ZIM): create the eyalet or reorganise it.
-	oe_eyalet_decision_ZIM = {
+	# Swahili (ZAN): create the eyalet or reorganise it.
+	oe_eyalet_decision_ZAN = {
 		potential = {
 			OR = {
 				tag = TUR
 				tag = RUM
 			}
 			has_dlc = "Domination"
-			oe_tag_usable_ZIM = yes
+			oe_tag_usable_ZAN = yes
 			# Show only after the eyalet capital has been taken; once the
 			# eyalet exists, show when there is more eligible land to hand over.
 			OR = {
-				owns = 1184
+				owns = 1196
 				AND = {
-					country_exists = ZIM
-					ZIM = { is_subject_of_type = core_eyalet }
+					country_exists = ZAN
+					ZAN = { is_subject_of_type = core_eyalet }
 					any_owned_province = {
 						oe_eyalet_eligible_province = yes
-						oe_province_targets_ZIM = yes
+						oe_province_targets_ZAN = yes
 					}
 				}
 			}
 		}
 		allow = {
-			oe_tag_usable_ZIM = yes
+			oe_tag_usable_ZAN = yes
 			any_owned_province = {
 				oe_eyalet_eligible_province = yes
 				custom_trigger_tooltip = {
 					tooltip = oe_eyalet_eligible_province_tt
-					oe_province_targets_ZIM = yes
+					oe_province_targets_ZAN = yes
 				}
 			}
 		}
 		effect = {
 			if = {
-				limit = { NOT = { country_exists = ZIM } }
-				country_event = { id = oe_eyalet.1298 }
+				limit = { NOT = { country_exists = ZAN } }
+				country_event = { id = oe_eyalet.1296 }
 			}
 			else_if = {
 				limit = {
-					country_exists = ZIM
-					ZIM = { is_subject_of_type = core_eyalet }
+					country_exists = ZAN
+					ZAN = { is_subject_of_type = core_eyalet }
 				}
-				country_event = { id = oe_eyalet.1299 }
+				country_event = { id = oe_eyalet.1297 }
 			}
 		}
 		ai_will_do = {
