@@ -10,7 +10,7 @@
 
 | 路径 | 作用 | 是否进入创意工坊 |
 | --- | --- | --- |
-| `decisions/`、`common/`、`localisation/`、`docs/eyalet_area_tag_map.csv` | 模组本体 | 是 |
+| `decisions/`、`events/`、`common/`、`localisation/`、`docs/eyalet_area_tag_map.csv` | 模组本体 | 是 |
 | `descriptor.mod` | 模组描述文件（名称、路径、版本、支持版本、标签） | 是，放在上传文件夹内 |
 | `README.md` | 模组内详细说明 | 是（可选，但建议保留） |
 | `thumbnail.png` | 创意工坊预览图（当前 512×512 PNG，约 789 KB） | 上传时单独选择，同时也保留在文件夹内 |
@@ -28,6 +28,7 @@ thumbnail.png
 common/event_modifiers/ottoman_overseas_eyalet_modifiers.txt
 common/scripted_triggers/ottoman_eyalet_mapping_triggers.txt
 decisions/ottoman_overseas_eyalet_decisions.txt
+events/ottoman_overseas_eyalet_events.txt
 docs/eyalet_area_tag_map.csv
 localisation/ottoman_overseas_eyalet_l_english.yml
 localisation/ottoman_overseas_eyalet_l_simp_chinese.yml
@@ -55,10 +56,10 @@ localisation/ottoman_overseas_eyalet_l_simp_chinese.yml
    源目录改动后必须重新同步 `.steam_upload/OttomanEyaletExpansion`，否则会上传旧文件。同步命令见第 3 节。
 
 4. **描述文件内容是最新的**
-   `docs/steam_workshop_description_zh.txt` 已同步当前机制：删除“和平 12 个月”限制，补充“划归行政区 / Transfer to Existing Eyalet”，并说明决议始终可见、能否点击由 `allow` 决定。发布时直接复制粘贴到创意工坊页面即可；若之后再改机制，记得同步更新该文件。
+   `docs/steam_workshop_description_zh.txt` 已同步当前机制：按目标 TAG 一个决议，占领该 TAG 历史首府后才显示；首次执行触发“创建XX行省”，之后触发“划分XX行省行政区”。发布时直接复制粘贴到创意工坊页面即可；若之后再改机制，记得同步更新该文件。
 
 5. **版本号**
-   `descriptor.mod` 当前为 `version = "1.0.0"`、`supported_version = "1.37.*"`。每次更新建议递增 `version`（如 `1.0.1`），并在更新说明（changenote）中写明改动。
+   `descriptor.mod` 当前为 `version = "1.0.2"`、`supported_version = "1.37.*"`。每次更新建议递增 `version`，并在更新说明（changenote）中写明改动。
 
 6. **缩略图**
    - 当前 `thumbnail.png`：512×512，PNG，806,892 字节（约 789 KB）。
@@ -94,6 +95,7 @@ $files = @(
   'common\event_modifiers\ottoman_overseas_eyalet_modifiers.txt',
   'common\scripted_triggers\ottoman_eyalet_mapping_triggers.txt',
   'decisions\ottoman_overseas_eyalet_decisions.txt',
+  'events\ottoman_overseas_eyalet_events.txt',
   'docs\eyalet_area_tag_map.csv',
   'localisation\ottoman_overseas_eyalet_l_english.yml',
   'localisation\ottoman_overseas_eyalet_l_simp_chinese.yml'
@@ -186,7 +188,7 @@ EU4 的 `.mod` 文件使用字段名 `remote_file_id`（不是 `publishedfileid`
 ```text
 name = "Ottoman Eyalet Expansion"
 path = "mod/OttomanEyaletExpansion"
-version = "1.0.1"
+version = "1.0.2"
 supported_version = "1.37.*"
 remote_file_id = "1234567890"
 tags = {
@@ -269,8 +271,8 @@ steamcmd +login <Steam账号> +workshop_build_item "C:\完整路径\workshop_bui
 1. 用另一个 Steam 账号或退出登录状态打开创意工坊页面，确认可见性符合预期。
 2. 订阅条目，让 Steam 下载到 `workshop/content/281990/<id>/`。
 3. 在启动器中启用模组，进入游戏确认：
-   - 两个决议都显示；
-   - 战时决议可点击（不再有 12 个月和平限制）；
-   - “划归行政区”能把省份转交给已有的核心行省；
+   - 未占领目标 TAG 首府时，对应决议不显示；占领首府后才出现；
+   - 首次点击触发“创建XX行省”，整个 Area 的合格省份被移交；
+   - 行省已存在时再次点击触发“划分XX行省行政区”，治下合格省份全部移交；
    - 中文在 EU4DLL 双字节补丁下正常显示。
 4. 若发现问题，修正后递增版本号并重复第 5 节更新流程。
